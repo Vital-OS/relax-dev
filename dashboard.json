@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-11-28T13:31:36+00:00",
+  "generated_at": "2026-11-29T13:43:46+00:00",
   "repo": "nimmsel23/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/nimmsel23/relax-dev",
-   "pushed_at": "2026-11-28T07:12:33Z",
+   "pushed_at": "2026-11-28T13:31:41Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://nimmsel23.github.io/relax-dev/"
@@ -152,12 +152,8 @@
   ],
   "activity": [
    {
-    "day": "2026-11-08",
-    "n": 1
-   },
-   {
     "day": "2026-11-09",
-    "n": 12
+    "n": 10
    },
    {
     "day": "2026-11-10",
@@ -234,27 +230,51 @@
    {
     "day": "2026-11-28",
     "n": 5
+   },
+   {
+    "day": "2026-11-29",
+    "n": 0
    }
   ],
   "workflows": [
-   {
-    "name": "PR-AutoMerge (Dependabot -> dev)",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-28T10:22:32Z",
-    "url": "https://github.com/nimmsel23/relax-dev/actions/runs/46134886784",
-    "sha": "1f4b9d3"
-   },
    {
     "name": "CI-Heilung (rote Läufe wiederholen)",
     "branch": "master",
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-11-28T09:22:57Z",
-    "url": "https://github.com/nimmsel23/relax-dev/actions/runs/46130206237",
+    "created_at": "2026-11-29T13:12:06Z",
+    "url": "https://github.com/nimmsel23/relax-dev/actions/runs/46266194318",
+    "sha": "1f4b9d3"
+   },
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "master",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T12:10:23Z",
+    "url": "https://github.com/nimmsel23/relax-dev/actions/runs/46260871784",
+    "sha": "1f4b9d3"
+   },
+   {
+    "name": "Auto-Promote dev -> master (Check (Relax))",
+    "branch": "master",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T12:06:42Z",
+    "url": "https://github.com/nimmsel23/relax-dev/actions/runs/46260557671",
+    "sha": "1f4b9d3"
+   },
+   {
+    "name": "PR-AutoMerge (Dependabot -> dev)",
+    "branch": "master",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T08:42:59Z",
+    "url": "https://github.com/nimmsel23/relax-dev/actions/runs/46243913861",
     "sha": "1f4b9d3"
    },
    {
@@ -278,16 +298,6 @@
     "sha": "1f4b9d3"
    },
    {
-    "name": "Auto-Promote dev -> master (Check (Relax))",
-    "branch": "master",
-    "event": "workflow_run",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-28T07:12:25Z",
-    "url": "https://github.com/nimmsel23/relax-dev/actions/runs/46120116680",
-    "sha": "66532e9"
-   },
-   {
     "name": "Check (Relax)",
     "branch": "dev",
     "event": "push",
@@ -306,16 +316,6 @@
     "created_at": "2026-11-28T07:11:56Z",
     "url": "https://github.com/nimmsel23/relax-dev/actions/runs/46120080076",
     "sha": "1f4b9d3"
-   },
-   {
-    "name": "Org-Bot (PR anlegen & mergen)",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-28T05:01:57Z",
-    "url": "https://github.com/nimmsel23/relax-dev/actions/runs/46110224911",
-    "sha": "eee8316"
    }
   ],
   "issues": [],
