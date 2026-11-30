@@ -65,7 +65,7 @@ Check (Relax) auf `dev` war rot (`43350514905`), weil die von `vos-portal` verte
 
 ## 2026-11-10 — GitHub Pages aktiviert (dev /docs)
 
-- Guide/Org-Queue leer, Feature-Freeze → CI/Docs: GitHub Pages für `relax-dev` per REST aktiviert (`POST /repos/nimmsel23/relax-dev/pages`, `build_type=legacy`, `source.branch=dev`, `path=/docs`).
+- Guide/Org-Queue leer, Feature-Freeze → CI/Docs: GitHub Pages für `relax-dev` per REST aktiviert (`POST /repos/Vital-OS/relax-dev/pages`, `build_type=legacy`, `source.branch=dev`, `path=/docs`).
 - Belege: Pages-Status `built` (Build `2026-11-10T14:12:46Z`→`14:14:13Z`, Commit `029527a`); Live `https://nimmsel23.github.io/relax-dev/` HTTP 200, Titel „Relax Documentation“.
 - AL-LOG `e7c2787` (Nachmittagslauf); NEXT Pages-Checkbox `[x]`.
 - Offen bleibt: Gemini absichtlich-roter-Check→Repair; Alert #24 `deepmerge` ohne Upstream-Patch; Store-Umbau Variante A nur mit CEO-+go.
@@ -1074,5 +1074,5 @@ Enabled Dependabot alerts and security updates. Configured weekly GitHub Actions
 ## 2026-11-07 — Gemini CI-Agent aktiviert
 
 - Agent-Workflow und lokale Trigger für `relax-dev` auf `dev` eingerichtet; `GEMINI_API_KEY` als Actions-Secret gesetzt.
-- `Check`/Preview und Agent-Run [42405224802](https://github.com/nimmsel23/relax-dev/actions/runs/42405224802) waren auf Commit `744438af` grün. Dieser Lauf war ein No-op auf einem erfolgreichen Check; ein roter Code-Fehler wurde noch nicht absichtlich simuliert.
+- `Check`/Preview und Agent-Run [42405224802](https://github.com/Vital-OS/relax-dev/actions/runs/42405224802) waren auf Commit `744438af` grün. Dieser Lauf war ein No-op auf einem erfolgreichen Check; ein roter Code-Fehler wurde noch nicht absichtlich simuliert.
 - Pushes und PR-Merges verwenden die eng berechtigte `GITHUB_TOKEN`-Workflow-Berechtigung; kein separates `SYNC_TOKEN` erforderlich.
