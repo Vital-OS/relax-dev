@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-11-30T16:06:49+00:00",
+  "generated_at": "2026-11-30T21:43:53+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-11-29T14:10:05Z",
+   "pushed_at": "2026-11-30T21:43:33Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -18,17 +18,23 @@
   "branches": {
    "main": "master",
    "has_dev": true,
-   "dev_behind": 0,
+   "dev_behind": 1,
    "dev_ahead": 0,
    "oldest_unpromoted": null,
    "dev_head": "1f4b9d3 2026-11-28T08:11:52+01:00",
-   "master_head": "1f4b9d3 2026-11-28T08:11:52+01:00"
+   "master_head": "fb14636 2026-11-30T21:43:30Z"
   },
   "work": {
    "branch": "master",
-   "sha": "1f4b9d3213d31fd6108f3d29124c362b68c766b0"
+   "sha": "fb146364a5bbfb6b3b17267ab379800a39fa27da"
   },
   "commits": [
+   {
+    "sha": "fb14636",
+    "date": "2026-11-30T21:43:30Z",
+    "author": "nimmsel23",
+    "subject": "ci: trunk-based master, retire dev promote and extra bots (#20)"
+   },
    {
     "sha": "1f4b9d3",
     "date": "2026-11-28T08:11:52+01:00",
@@ -142,12 +148,6 @@
     "date": "2026-11-16T11:26:46Z",
     "author": "Cursor Agent",
     "subject": "dashboard: master-Push baut ebenfalls dev"
-   },
-   {
-    "sha": "a35f38a",
-    "date": "2026-11-16T06:34:29+01:00",
-    "author": "Alpha",
-    "subject": "ci(automerge): Dependabot base=master auf base=dev retargeten"
    }
   ],
   "activity": [
@@ -233,10 +233,110 @@
    },
    {
     "day": "2026-11-30",
-    "n": 0
+    "n": 1
    }
   ],
   "workflows": [
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "master",
+    "event": "check_suite",
+    "status": "completed",
+    "conclusion": "skipped",
+    "created_at": "2026-11-30T21:43:40Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46519747108",
+    "sha": "fb14636"
+   },
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "codex/trunk-based",
+    "event": "pull_request_target",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T21:43:38Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46519741899",
+    "sha": "f4f76b1"
+   },
+   {
+    "name": "Live Deploy (Relax master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-11-30T21:43:34Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46519729557",
+    "sha": "fb14636"
+   },
+   {
+    "name": "Check (Relax)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-11-30T21:43:34Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46519729528",
+    "sha": "fb14636"
+   },
+   {
+    "name": "Gemini CI Agent",
+    "branch": "master",
+    "event": "workflow_run",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T21:38:00Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46518781469",
+    "sha": "1f4b9d3"
+   },
+   {
+    "name": "Auto-Promote dev -> master (Check (Relax))",
+    "branch": "master",
+    "event": "workflow_run",
+    "status": "completed",
+    "conclusion": "skipped",
+    "created_at": "2026-11-30T21:37:32Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46518698693",
+    "sha": "1f4b9d3"
+   },
+   {
+    "name": "PR-AutoMerge (Dependabot -> dev)",
+    "branch": "master",
+    "event": "workflow_run",
+    "status": "completed",
+    "conclusion": "skipped",
+    "created_at": "2026-11-30T21:37:32Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46518698660",
+    "sha": "1f4b9d3"
+   },
+   {
+    "name": "Preview (Relax)",
+    "branch": "codex/trunk-based",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T21:36:57Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46518595437",
+    "sha": "f4f76b1"
+   },
+   {
+    "name": "Check (Relax)",
+    "branch": "codex/trunk-based",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T21:36:57Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46518595345",
+    "sha": "f4f76b1"
+   },
+   {
+    "name": "Gemini CI Agent",
+    "branch": "codex/trunk-based",
+    "event": "pull_request_target",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T21:36:57Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46518595315",
+    "sha": "f4f76b1"
+   },
    {
     "name": "CI-Heilung (rote Läufe wiederholen)",
     "branch": "master",
@@ -245,46 +345,6 @@
     "conclusion": "success",
     "created_at": "2026-11-30T13:21:56Z",
     "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46427650703",
-    "sha": "1f4b9d3"
-   },
-   {
-    "name": "Org-Bot (PR anlegen & mergen)",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-30T11:54:54Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46413629810",
-    "sha": "1f4b9d3"
-   },
-   {
-    "name": "Auto-Promote dev -> master (Check (Relax))",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-30T11:52:28Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46413272245",
-    "sha": "1f4b9d3"
-   },
-   {
-    "name": "PR-AutoMerge (Dependabot -> dev)",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-30T08:14:27Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46379976659",
-    "sha": "1f4b9d3"
-   },
-   {
-    "name": "Gemini CI Agent",
-    "branch": "master",
-    "event": "workflow_run",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-29T14:10:43Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46271378651",
     "sha": "1f4b9d3"
    },
    {
@@ -316,16 +376,6 @@
     "created_at": "2026-11-29T14:10:10Z",
     "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46271326311",
     "sha": "0454e10"
-   },
-   {
-    "name": "Live Deploy (Relax master)",
-    "branch": "master",
-    "event": "workflow_dispatch",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-28T07:12:34Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46120128416",
-    "sha": "1f4b9d3"
    },
    {
     "name": "Check (Relax)",
