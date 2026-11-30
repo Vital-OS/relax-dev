@@ -11,4 +11,4 @@ Learning and practice app for relaxation training, combining course foundations,
 
 - [Course sources](ENTSPANNUNGSTRAINER-QUELLEN.md)
 - [Repository README](../README.md)
-- [Source repository](https://github.com/nimmsel23/relax-dev)
+- [Source repository](https://github.com/Vital-OS/relax-dev)
