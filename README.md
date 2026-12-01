@@ -46,7 +46,7 @@ Ein frischer Checkout reicht — kein `~/.env`, kein Vault, keine vorhandene `da
 - **Setup:** `scripts/ci-install.sh` ist der gemeinsame Einstieg für Devcontainer und CI. `pnpm-lock.yaml` ist eingecheckt und wird strikt verwendet (`--frozen-lockfile`); nach Änderungen an `package.json` mit `pnpm install` neu erzeugen und mit committen. Ein `pnpm-workspace.yaml` liegt bewusst nicht im Repo; das Skript schreibt die nötige `allowBuilds`-Freigabe flüchtig, wenn kein Workspace darüber liegt.
 - **Datenbank:** Python `sqlite3` liest und aktualisiert die KB in `data/kb.db`; YAML-Migrationen bleiben ein separater Authoring-Schritt.
 - **Optional:** Vault-Treffer (`~/Vitaltrainer`, `~/BODY`) gibt es nur mit lokalem Vault; ohne ihn antwortet `/api/knowledge/vault/*` mit 404. Gemini-Anreicherung braucht `GEMINI_API_KEY` als Umgebungsvariable (als Codespaces-Secret o. ä.).
-- **CI:** `check.yml` (Install, Tests, Build) läuft bei jedem PR und `dev`-Push, `preview-dev.yml` baut einen 24-h-Preview-Channel. Live-Deploys laufen nicht von einem Rechner, sondern per CI über den Release-Weg `dev` → `master` → `vitalos` (siehe `AGENTS.md`).
+- **CI:** `check.yml` (Install, Tests, Build) läuft bei jedem PR gegen `master` und bei jedem Push auf `master`. `preview-dev.yml` baut einen 24-h-Preview-Channel je PR. Live-Deploys laufen nicht von einem Rechner, sondern per CI von `master` (siehe `AGENTS.md`).
 
 ---
 

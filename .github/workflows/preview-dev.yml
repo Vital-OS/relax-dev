@@ -1,33 +1,18 @@
-# Preview-Deploy für Relax: dev-Push → 24h-Channel "dev", PR → eigener PR-Channel.
+# Preview-Deploy für Relax: PR gegen master → eigener PR-Channel (24h).
+# Kein fester Kanal "dev", kein Push-Trigger auf dev (trunk-basiert, 30.11.2026).
 #
 # Relax baut standalone (pnpm laut packageManager, mit pnpm-lock.yaml), kein vitalos-Meta-Repo nötig.
 # Ersetzt firebase-hosting-dev-preview.yml (jetzt in workflows.disabled/): der alte Workflow
 # lief nur auf dev-Push, hatte keinen PR-Trigger und war beim letzten Lauf (2026-08-23) im
 # Firebase-Schritt rot. App-Target vos-relax; die alte Site ist nur ein Live-Redirect.
-# Telegram-Link wie in den anderen Modulen.
+# workflow_dispatch legt einen kurzlebigen Kanal "manual" an und deployt nicht live.
 
-name: Preview (Relax dev)
+name: Preview (Relax)
 
 on:
   workflow_dispatch:
-  push:
-    branches: [dev]
-    paths:
-      - 'src/**'
-      - 'public/**'
-      - 'index.html'
-      - 'vite.config.*'
-      - 'postcss.config.*'
-      - 'tailwind.config.*'
-      - 'firebase.json'
-      - 'package.json'
-      - 'scripts/ci-install.sh'
-      - 'pnpm-lock.yaml'
-      - '.github/workflows/preview-dev.yml'
-      - '!**/*.md'
-      - '!**/*.bak*'
   pull_request:
-    branches: [master, dev]
+    branches: [master]
     paths:
       - 'src/**'
       - 'public/**'
@@ -76,19 +61,5 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_FITNESS_AOS || secrets.FIREBASE_SERVICE_ACCOUNT }}
           projectId: fitness-aos
           target: vos-relax
-          channelId: ${{ github.event_name != 'pull_request' && 'dev' || '' }}
+          channelId: ${{ github.event_name == 'pull_request' && format('pr{0}', github.event.pull_request.number) || 'manual' }}
           expires: 24h
-
-      - name: Telegram-Link senden
-        if: success()
-        uses: appleboy/telegram-action@master
-        with:
-          to: ${{ secrets.TELEGRAM_TO }}
-          token: ${{ secrets.TELEGRAM_TOKEN }}
-          message: |
-            🚀 Preview für Relax (${{ github.event_name == 'pull_request' && format('PR #{0}', github.event.pull_request.number) || 'dev' }}) gebaut!
-
-            🔗 ${{ steps.firebase_deploy.outputs.details_url }}
-            ⏱️ Gültig 24h.
-
-            Commit: ${{ github.event.pull_request.title || github.event.head_commit.message }}

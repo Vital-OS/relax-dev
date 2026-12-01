@@ -1,4 +1,5 @@
-# Check für Relax: Build auf jedem PR/dev-Push, ohne Deploy und ohne Firebase-Secrets.
+# Check für Relax: Build auf jedem PR gegen master und auf jedem Push auf master,
+# ohne Deploy und ohne Firebase-Secrets. Kein dev-Trigger (trunk-basiert, 30.11.2026).
 #
 # Gleicher Aufbau wie preview-dev.yml (standalone, pnpm), aber ohne Pfadfilter und ohne
 # Preview (Muster aus fitness-dev/check.yml).
@@ -8,9 +9,9 @@ name: Check (Relax)
 on:
   workflow_dispatch:
   push:
-    branches: [dev]
+    branches: [master]
   pull_request:
-    branches: [master, dev]
+    branches: [master]
 
 concurrency:
   group: check-${{ github.ref }}

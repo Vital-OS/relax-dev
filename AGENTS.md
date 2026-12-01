@@ -1,21 +1,23 @@
 # AGENTS.md — Relax
 
-**Simplicity (Owner 2026-11-11):** So simpel wie möglich. Ausnahme nur `vitalos/prod`. CI-Spine: Check → automerge-pr → automerge → Deploy (CI.md §1).
+**Simplicity (Owner 2026-11-11):** So simpel wie möglich. Ausnahme nur `vitalos/prod`. CI-Spine: Check auf PR und `master` → Org-Bot mergt grün → Deploy (vos#187).
 
 <!-- release-weg:start -->
 ## Release-Weg und Branches (Relax)
 
-Stand 2026-11-09. Ausführlich: `~/vitalos/docs/DEPLOYMENT.md`.
+Stand 2026-11-30. Entscheid: `org/DECISIONS/2026-11-30-trunk-based-dev-repos.md` in vos (PR nimmsel23/vos#187).
 
-**dev → master** (+ Shell-Pin auf `origin/master`)
+**`master` ist der einzige Hauptbranch** (+ Shell-Pin auf `origin/master`)
 
 | Branch | Rolle | Lokal |
 |---|---|---|
-| `dev` | Edits und Previews (Preview-Channel `dev`, PR-Channel je PR) | ja — dieser Klon steht fest auf `dev` |
-| `master` | **Standalone-Prod** (eigene Hosting-Site (siehe `firebase.json`/`.firebaserc`)); deployt nur per CI (`Live Deploy (Relax master)`) | nein, lokal nicht nötig |
+| `master` | **Standalone-Prod** (eigene Hosting-Site, siehe `firebase.json`/`.firebaserc`). PRs gehen direkt hierher. Check läuft auf dem PR und auf jedem Push. Live-Deploy nur per CI (`Live Deploy (Relax master)`) | Agenten arbeiten auf `codex/`, `vibe/`, `claude/`, `research/`, `orch/` |
+| `dev` | liegt noch remote, wird nicht benutzt. Nicht löschen, nicht neu anlegen | nein |
 | `vitalos` | **Legacy** (darf remote noch existieren) — kein Pin-Ziel mehr | nicht für Shell nutzen |
 
-- Release (automatisch): `dev` committen und pushen. Nach grünem Check promotet `automerge.yml` nach `master` und startet den Live-Deploy. Direkte Pushes auf `master` vermeiden; Hotfixes über `dev`.
+- Agenten öffnen PRs gegen `master`. Der Org-Bot mergt, sobald `check` grün ist. Kein Promote `dev` → `master`.
+- `automerge.yml` und `automerge-pr.yml` liegen unter `.github/workflows.disabled/`. Dependabot zielt auf den Default-Branch `master`.
+- Preview: ein Kanal je PR. Kein fester Kanal `dev`.
 - Shell: `vos-release` / `vos-ship` pinnt `origin/master` (detached im `*-app`) und bumpt den Meta-Pointer → `deploy-shell.yml`. Vorher `vos-overview`.
 - `.gitmodules` im Meta-Repo: `branch = master`. Kein Auto-Vorspulen eines App-Branches `vitalos` mehr.
 - Parallel-Branches/Worktrees nur mit Owner-Ausnahme.
