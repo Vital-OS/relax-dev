@@ -1,5 +1,6 @@
 import { lazy, Suspense, useState, useEffect } from 'react'
 import { Activity, BookOpen, MoonStar, BarChart3, Zap, Beaker, Clock, Settings2, Wind, GraduationCap, MoreHorizontal, HeartPulse } from 'lucide-react'
+import { startReminderChecks } from './lib/meditationReminder.js'
 import { useCircadianTheme } from './hooks/useCircadianTheme.js'
 
 const Dashboard = lazy(() => import('./views/Dashboard.jsx'))
@@ -36,6 +37,7 @@ function tabFromHash() {
 }
 
 export default function App() {
+  useEffect(startReminderChecks, [])
   const [tab, setTab] = useState(() => {
     const hashTab = tabFromHash()
     if (hashTab) return hashTab

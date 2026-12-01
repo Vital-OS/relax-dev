@@ -82,6 +82,7 @@ export default defineConfig(({ command }) => ({
         ],
       },
       workbox: {
+        importScripts: ['./meditation-reminder.js'],
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
         navigateFallback: './index.html',
         navigateFallbackDenylist: [/^\/api/, /^\/relax-api/, /^\/session/, /^\/journal/, /^\/stats/, /^\/techniques/, /^\/export/, /^\/theme/, /^\/health/],
