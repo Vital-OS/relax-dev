@@ -40,3 +40,6 @@ Der Stand wurde am 2026-11-02 an den aktuellen Modulablauf angepasst. `docs/NEXT
 *   **GitHub-Sicherheitslücken ignoriert:** Die `vos-release`-Ausgabe meldete 43 Schwachstellen in `vitalos`, die in der Selbstzusammenfassung und weiteren Bearbeitung nicht erwähnt wurden.
 *   **`vos-portal`-Warnung nicht analysiert:** Die Ursache der Registry-Abweichung und die Konsequenzen des Nicht-Ausführens von `vos-portal` wurden nicht untersucht.
 *   **`docs/apps.html`-Änderung unzureichend behandelt:** Die durch `portal.mjs` erzeugte und geänderte Datei wurde nicht weiter geprüft oder ihr Status geklärt, sondern nur als "uncommitted" belassen.
+
+## Morgenmeditation (2026-12-01)
+- Auf installiertem Android/iPhone Berechtigung, Test, Klickziel und Wiederöffnung prüfen. Für verlässliche Uhrzeit bei geschlossener App geplanten Web-Push-Sender ergänzen; Periodic Background Sync garantiert keinen Termin.
