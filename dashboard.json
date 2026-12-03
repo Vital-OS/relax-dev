@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-01T23:03:17+00:00",
+  "generated_at": "2026-12-03T04:13:32+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-01T18:55:15Z",
+   "pushed_at": "2026-12-01T23:03:23Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -148,16 +148,8 @@
   ],
   "activity": [
    {
-    "day": "2026-11-11",
-    "n": 0
-   },
-   {
-    "day": "2026-11-12",
-    "n": 15
-   },
-   {
     "day": "2026-11-13",
-    "n": 7
+    "n": 1
    },
    {
     "day": "2026-11-14",
@@ -230,6 +222,14 @@
    {
     "day": "2026-12-01",
     "n": 3
+   },
+   {
+    "day": "2026-12-02",
+    "n": 0
+   },
+   {
+    "day": "2026-12-03",
+    "n": 0
    }
   ],
   "workflows": [
@@ -239,8 +239,8 @@
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-01T23:02:05Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46765827766",
+    "created_at": "2026-12-02T18:08:00Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46935788176",
     "sha": "e9ef21e"
    },
    {
@@ -249,8 +249,8 @@
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-01T19:58:21Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46732365902",
+    "created_at": "2026-12-02T16:15:31Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/46923893507",
     "sha": "e9ef21e"
    },
    {
