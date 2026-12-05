@@ -29,6 +29,7 @@ jobs:
   dashboard:
     uses: Vital-OS/dashboards/.github/workflows/repo-dashboard.yml@engine
     with:
+      engine_owner: Vital-OS
       branch: master
       deep: ${{ github.event.schedule == '40 4 * * 1' || inputs.deep == true }}
       engine_owner: Vital-OS
