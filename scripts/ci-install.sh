@@ -38,6 +38,7 @@ overrides:
   '@firebase/util': '^1.12.1'
   '@grpc/grpc-js@<1.13.6': '^1.14.6'
   'minimatch@>=7 <11.0.1': '11.0.5'
+  'websocket-driver': '^0.8.3'
 YAML
 
 pnpm install --frozen-lockfile
