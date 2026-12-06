@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-06T10:39:36+00:00",
+  "generated_at": "2026-12-06T10:47:30+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-06T10:39:19Z",
+   "pushed_at": "2026-12-06T10:47:17Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -18,13 +18,19 @@
   "branches": {
    "main": "master",
    "has_dev": false,
-   "master_head": "2d0a24a 2026-12-06T11:39:15+01:00"
+   "master_head": "995c2e3 2026-12-06T11:47:09+01:00"
   },
   "work": {
    "branch": "master",
-   "sha": "2d0a24aedb248824e9f2ff8976f1a3dfacdbd1e6"
+   "sha": "995c2e360373cedf0a86b415295e00f01c193cec"
   },
   "commits": [
+   {
+    "sha": "995c2e3",
+    "date": "2026-12-06T11:47:09+01:00",
+    "author": "nimmsel23",
+    "subject": "ci(dependabot): Override-Pins ignorieren (vite/rolldown/rollup-Linie)"
+   },
    {
     "sha": "2d0a24a",
     "date": "2026-12-06T11:39:15+01:00",
@@ -138,12 +144,6 @@
     "date": "2026-11-24T10:11:40+01:00",
     "author": "nimmsel23",
     "subject": "ci: Approval-Agent-Freigabe zählt als peer-ok (Daniel 24.11.2026 10:08)"
-   },
-   {
-    "sha": "bc44f2f",
-    "date": "2026-11-24T08:46:39+01:00",
-    "author": "nimmsel23",
-    "subject": "ci: Org-Bot/ci-heal mit zwei Zeitplan-Slots abseits der vollen Stunde + repository_dispatch"
    }
   ],
   "activity": [
@@ -229,19 +229,19 @@
    },
    {
     "day": "2026-12-06",
-    "n": 3
+    "n": 4
    }
   ],
   "workflows": [
    {
-    "name": "Live Deploy (Relax master)",
+    "name": "Org-Bot (PR anlegen & mergen)",
     "branch": "master",
-    "event": "push",
-    "status": "in_progress",
-    "conclusion": null,
-    "created_at": "2026-12-06T10:39:21Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47639600444",
-    "sha": "2d0a24a"
+    "event": "check_suite",
+    "status": "completed",
+    "conclusion": "skipped",
+    "created_at": "2026-12-06T10:47:17Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640305165",
+    "sha": "995c2e3"
    },
    {
     "name": "Check (Relax)",
@@ -249,9 +249,19 @@
     "event": "push",
     "status": "in_progress",
     "conclusion": null,
-    "created_at": "2026-12-06T10:39:21Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47639600355",
-    "sha": "2d0a24a"
+    "created_at": "2026-12-06T10:47:14Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640300587",
+    "sha": "995c2e3"
+   },
+   {
+    "name": "Live Deploy (Relax master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-06T10:47:14Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640300556",
+    "sha": "995c2e3"
    },
    {
     "name": "Preview (Relax)",
@@ -312,16 +322,6 @@
     "created_at": "2026-12-06T10:34:11Z",
     "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47639141793",
     "sha": "8ea9fa9"
-   },
-   {
-    "name": "Org-Bot (PR anlegen & mergen)",
-    "branch": "master",
-    "event": "check_run",
-    "status": "completed",
-    "conclusion": "skipped",
-    "created_at": "2026-12-06T10:33:08Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47639045342",
-    "sha": "69ac269"
    },
    {
     "name": "CI-Heilung (rote Läufe wiederholen)",
@@ -406,23 +406,7 @@
     "author": "nimmsel23"
    }
   ],
-  "pulls": [
-   {
-    "number": 28,
-    "title": "deps: bump the minor-and-patch group with 13 updates",
-    "created_at": "2026-12-06T10:38:38Z",
-    "updated_at": "2026-12-06T10:38:40Z",
-    "labels": [
-     "dependencies",
-     "javascript"
-    ],
-    "url": "https://github.com/Vital-OS/relax-dev/pull/28",
-    "author": "dependabot[bot]",
-    "head": "dependabot/npm_and_yarn/minor-and-patch-c954d5615d",
-    "base": "master",
-    "draft": false
-   }
-  ],
+  "pulls": [],
   "live_sites": [
    "https://relax-vos.web.app",
    "https://vos-relax.web.app"
