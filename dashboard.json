@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-06T11:23:44+00:00",
+  "generated_at": "2026-12-06T11:25:19+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-06T11:23:27Z",
+   "pushed_at": "2026-12-06T11:24:59Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -18,13 +18,19 @@
   "branches": {
    "main": "master",
    "has_dev": false,
-   "master_head": "09ee2e0 2026-12-06T12:23:24+01:00"
+   "master_head": "66685e4 2026-12-06T12:24:56+01:00"
   },
   "work": {
    "branch": "master",
-   "sha": "09ee2e0188d6afb8031e22905385e923c225eab4"
+   "sha": "66685e49125d2719df8edd8a5f734c10ba8b06c3"
   },
   "commits": [
+   {
+    "sha": "66685e4",
+    "date": "2026-12-06T12:24:56+01:00",
+    "author": "nimmsel23",
+    "subject": "deps: minor/patch-Updates aus Dependabot #30 übernommen"
+   },
    {
     "sha": "09ee2e0",
     "date": "2026-12-06T12:23:24+01:00",
@@ -138,12 +144,6 @@
     "date": "2026-11-28T07:56:23+01:00",
     "author": "Alpha",
     "subject": "Merge remote-tracking branch 'origin/dev' into dev"
-   },
-   {
-    "sha": "eee8316",
-    "date": "2026-11-24T10:39:37+01:00",
-    "author": "nimmsel23",
-    "subject": "ci: Merge nur mit --match-head-commit des geprüften Heads"
    }
   ],
   "activity": [
@@ -229,29 +229,29 @@
    },
    {
     "day": "2026-12-06",
-    "n": 8
+    "n": 9
    }
   ],
   "workflows": [
-   {
-    "name": "Live Deploy (Relax master)",
-    "branch": "master",
-    "event": "push",
-    "status": "in_progress",
-    "conclusion": null,
-    "created_at": "2026-12-06T11:23:29Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47643561293",
-    "sha": "09ee2e0"
-   },
    {
     "name": "Check (Relax)",
     "branch": "master",
     "event": "push",
     "status": "in_progress",
     "conclusion": null,
-    "created_at": "2026-12-06T11:23:29Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47643561252",
-    "sha": "09ee2e0"
+    "created_at": "2026-12-06T11:25:01Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47643697524",
+    "sha": "66685e4"
+   },
+   {
+    "name": "Live Deploy (Relax master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-06T11:25:01Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47643697373",
+    "sha": "66685e4"
    },
    {
     "name": "Preview (Relax)",
@@ -375,24 +375,7 @@
     "author": "nimmsel23"
    }
   ],
-  "pulls": [
-   {
-    "number": 30,
-    "title": "deps: bump the minor-and-patch group across 1 directory with 11 updates",
-    "created_at": "2026-12-06T10:53:18Z",
-    "updated_at": "2026-12-06T11:16:20Z",
-    "labels": [
-     "dependencies",
-     "javascript",
-     "org-bot-policy-test"
-    ],
-    "url": "https://github.com/Vital-OS/relax-dev/pull/30",
-    "author": "dependabot[bot]",
-    "head": "dependabot/npm_and_yarn/minor-and-patch-29577b982f",
-    "base": "master",
-    "draft": false
-   }
-  ],
+  "pulls": [],
   "live_sites": [
    "https://relax-vos.web.app",
    "https://vos-relax.web.app"
