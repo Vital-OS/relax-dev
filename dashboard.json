@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-06T10:48:49+00:00",
+  "generated_at": "2026-12-06T10:52:39+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-06T10:48:23Z",
+   "pushed_at": "2026-12-06T10:52:21Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -18,13 +18,19 @@
   "branches": {
    "main": "master",
    "has_dev": false,
-   "master_head": "9705a2a 2026-12-06T11:48:20+01:00"
+   "master_head": "1d94a09 2026-12-06T11:52:17+01:00"
   },
   "work": {
    "branch": "master",
-   "sha": "9705a2a9b8211553a3800b9019254d0fde85fa45"
+   "sha": "1d94a095718e77a20511359c689e0ac1eb6a1fff"
   },
   "commits": [
+   {
+    "sha": "1d94a09",
+    "date": "2026-12-06T11:52:17+01:00",
+    "author": "nimmsel23",
+    "subject": "ci(preview): Guard-Fix — Workflow-Kontext liefert 'dependabot[bot]'"
+   },
    {
     "sha": "9705a2a",
     "date": "2026-12-06T11:48:20+01:00",
@@ -138,12 +144,6 @@
     "date": "2026-11-24T10:26:22+01:00",
     "author": "nimmsel23",
     "subject": "fix(ci): Approval zählt nicht bei offenem Security-Befund HIGH/CRITICAL"
-   },
-   {
-    "sha": "3a367aa",
-    "date": "2026-11-24T10:19:08+01:00",
-    "author": "nimmsel23",
-    "subject": "fix(ci): Org-Bot fail-closed, Merge-Logik ist Klasse B (Security Review vos#125)"
    }
   ],
   "activity": [
@@ -229,10 +229,60 @@
    },
    {
     "day": "2026-12-06",
-    "n": 5
+    "n": 6
    }
   ],
   "workflows": [
+   {
+    "name": "Live Deploy (Relax master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-06T10:52:23Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640753495",
+    "sha": "1d94a09"
+   },
+   {
+    "name": "Check (Relax)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-06T10:52:22Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640753422",
+    "sha": "1d94a09"
+   },
+   {
+    "name": "Check (Relax)",
+    "branch": "dependabot/github_actions/actions-f53d73353a",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-06T10:49:23Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640485734",
+    "sha": "07c9675"
+   },
+   {
+    "name": "Preview (Relax)",
+    "branch": "dependabot/github_actions/actions-f53d73353a",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-06T10:49:23Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640485704",
+    "sha": "07c9675"
+   },
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "dependabot/github_actions/actions-f53d73353a",
+    "event": "pull_request_target",
+    "status": "completed",
+    "conclusion": "startup_failure",
+    "created_at": "2026-12-06T10:49:21Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640483486",
+    "sha": "07c9675"
+   },
    {
     "name": "Org-Bot (PR anlegen & mergen)",
     "branch": "master",
@@ -242,56 +292,6 @@
     "created_at": "2026-12-06T10:48:30Z",
     "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640410684",
     "sha": "9705a2a"
-   },
-   {
-    "name": "Live Deploy (Relax master)",
-    "branch": "master",
-    "event": "push",
-    "status": "in_progress",
-    "conclusion": null,
-    "created_at": "2026-12-06T10:48:25Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640403521",
-    "sha": "9705a2a"
-   },
-   {
-    "name": "Check (Relax)",
-    "branch": "master",
-    "event": "push",
-    "status": "in_progress",
-    "conclusion": null,
-    "created_at": "2026-12-06T10:48:25Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640403481",
-    "sha": "9705a2a"
-   },
-   {
-    "name": "Preview (Relax)",
-    "branch": "dependabot/github_actions/actions-f53d73353a",
-    "event": "pull_request",
-    "status": "completed",
-    "conclusion": "failure",
-    "created_at": "2026-12-06T10:48:08Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640378295",
-    "sha": "1d24faf"
-   },
-   {
-    "name": "Check (Relax)",
-    "branch": "dependabot/github_actions/actions-f53d73353a",
-    "event": "pull_request",
-    "status": "in_progress",
-    "conclusion": null,
-    "created_at": "2026-12-06T10:48:08Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640378253",
-    "sha": "1d24faf"
-   },
-   {
-    "name": "Org-Bot (PR anlegen & mergen)",
-    "branch": "dependabot/github_actions/actions-f53d73353a",
-    "event": "pull_request_target",
-    "status": "completed",
-    "conclusion": "startup_failure",
-    "created_at": "2026-12-06T10:48:06Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640375640",
-    "sha": "1d24faf"
    },
    {
     "name": "Preview (Relax)",
@@ -409,9 +409,9 @@
   "pulls": [
    {
     "number": 29,
-    "title": "ci: bump the actions group with 4 updates",
+    "title": "ci: bump the actions group across 1 directory with 4 updates",
     "created_at": "2026-12-06T10:48:02Z",
-    "updated_at": "2026-12-06T10:48:27Z",
+    "updated_at": "2026-12-06T10:49:19Z",
     "labels": [
      "dependencies",
      "github_actions"
