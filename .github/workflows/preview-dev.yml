@@ -30,6 +30,9 @@ on:
 
 jobs:
   preview:
+    # Dependabot-Bumps brauchen keinen Firebase-Preview — firebaseServiceAccount
+    # fehlt im PR-Kontext, sonst lägen alle Bump-PRs dauer-rot.
+    if: github.actor != 'app/dependabot'
     runs-on: ubuntu-latest
     permissions:
       contents: read
