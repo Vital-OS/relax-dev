@@ -25,7 +25,18 @@ updates:
   directory: /
   cooldown:
     default-days: 14
+  # Override-Pins: vite/rolldown/rollup/@vitejs/plugin-react/@firebase/util
+  # stehen als Exakt-Pins in package.json UND als overrides in
+  # scripts/ci-install.sh (flüchtige Workspace-Konfig) — Dependabot kennt
+  # die nicht und erzeugt sonst ERR_PNPM_LOCKFILE_CONFIG_MISMATCH (PR #28).
+  # @grpc/grpc-js und minimatch sind Bereichs-Overrides und bleiben offen.
+  # Majors bewusst manuell (Agenten-Lanes) — Fuel-Politik (fuel-dev #69).
   ignore:
+  - dependency-name: vite
+  - dependency-name: "@vitejs/plugin-react"
+  - dependency-name: rolldown
+  - dependency-name: rollup
+  - dependency-name: "@firebase/util"
   - dependency-name: "*"
     update-types: ["version-update:semver-major"]
   groups:
