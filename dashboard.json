@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-07T16:19:00+00:00",
+  "generated_at": "2026-12-08T08:18:30+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-07T16:18:41Z",
+   "pushed_at": "2026-12-08T08:18:09Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -18,13 +18,19 @@
   "branches": {
    "main": "master",
    "has_dev": false,
-   "master_head": "966c30a 2026-12-07T17:18:38+01:00"
+   "master_head": "fabf8a0 2026-12-08T08:18:07Z"
   },
   "work": {
    "branch": "master",
-   "sha": "966c30af4b01b10af6da014395aa5e3feafad05a"
+   "sha": "fabf8a040e2e60b3789b17b0d48e0c335a8c8c2b"
   },
   "commits": [
+   {
+    "sha": "fabf8a0",
+    "date": "2026-12-08T08:18:07Z",
+    "author": "vitalos-org-bot[bot]",
+    "subject": "fix(org-bot): cursor/ als Agenten-Branch erkennen (#33)"
+   },
    {
     "sha": "966c30a",
     "date": "2026-12-07T17:18:38+01:00",
@@ -138,19 +144,9 @@
     "date": "2026-11-28T08:01:04+01:00",
     "author": "Alpha",
     "subject": "fix(hosting): redirect legacy site root explicitly"
-   },
-   {
-    "sha": "b801b59",
-    "date": "2026-11-28T07:58:44+01:00",
-    "author": "Alpha",
-    "subject": "style(portal): satisfy CI formatter"
    }
   ],
   "activity": [
-   {
-    "day": "2026-11-17",
-    "n": 0
-   },
    {
     "day": "2026-11-18",
     "n": 0
@@ -230,28 +226,22 @@
    {
     "day": "2026-12-07",
     "n": 2
+   },
+   {
+    "day": "2026-12-08",
+    "n": 1
    }
   ],
   "workflows": [
    {
     "name": "Org-Bot (PR anlegen & mergen)",
-    "branch": "master",
-    "event": "check_suite",
+    "branch": "codex/org-bot-cursor-prefix",
+    "event": "pull_request_target",
     "status": "completed",
-    "conclusion": "skipped",
-    "created_at": "2026-12-07T16:18:47Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47864856156",
-    "sha": "966c30a"
-   },
-   {
-    "name": "Live Deploy (Relax master)",
-    "branch": "master",
-    "event": "push",
-    "status": "in_progress",
-    "conclusion": null,
-    "created_at": "2026-12-07T16:18:42Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47864840499",
-    "sha": "966c30a"
+    "conclusion": "success",
+    "created_at": "2026-12-08T08:18:14Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/48018297888",
+    "sha": "e3ee2ca"
    },
    {
     "name": "Check (Relax)",
@@ -259,8 +249,48 @@
     "event": "push",
     "status": "in_progress",
     "conclusion": null,
-    "created_at": "2026-12-07T16:18:42Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47864840071",
+    "created_at": "2026-12-08T08:18:10Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/48018287422",
+    "sha": "fabf8a0"
+   },
+   {
+    "name": "Live Deploy (Relax master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-08T08:18:10Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/48018287105",
+    "sha": "fabf8a0"
+   },
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "master",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-08T08:17:52Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/48018242465",
+    "sha": "966c30a"
+   },
+   {
+    "name": "Check (Relax)",
+    "branch": "codex/org-bot-cursor-prefix",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-08T07:47:30Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/48013684830",
+    "sha": "e3ee2ca"
+   },
+   {
+    "name": "CI-Heilung (rote Läufe wiederholen)",
+    "branch": "master",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-08T07:33:19Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/48011628608",
     "sha": "966c30a"
    },
    {
@@ -292,16 +322,6 @@
     "created_at": "2026-12-07T13:06:17Z",
     "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47826906165",
     "sha": "66fe569"
-   },
-   {
-    "name": "CI-Heilung (rote Läufe wiederholen)",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-07T07:51:10Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47775221732",
-    "sha": "66685e4"
    },
    {
     "name": "Preview (Relax)",
