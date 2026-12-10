@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-09T18:20:45+00:00",
+  "generated_at": "2026-12-10T20:06:39+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-08T15:51:50Z",
+   "pushed_at": "2026-12-09T18:20:51Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -148,10 +148,6 @@
   ],
   "activity": [
    {
-    "day": "2026-11-19",
-    "n": 0
-   },
-   {
     "day": "2026-11-20",
     "n": 0
    },
@@ -230,6 +226,10 @@
    {
     "day": "2026-12-09",
     "n": 0
+   },
+   {
+    "day": "2026-12-10",
+    "n": 0
    }
   ],
   "workflows": [
@@ -239,8 +239,8 @@
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-09T05:54:17Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/48239556656",
+    "created_at": "2026-12-10T09:59:26Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/48520259339",
     "sha": "fabf8a0"
    },
    {
@@ -249,8 +249,8 @@
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-09T04:41:06Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/48230323075",
+    "created_at": "2026-12-10T08:11:53Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/48502343824",
     "sha": "fabf8a0"
    },
    {
@@ -382,19 +382,18 @@
     "created_at": "2026-12-06T10:53:39Z",
     "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47640861415",
     "sha": "219e43b"
-   },
-   {
-    "name": "Preview (Relax)",
-    "branch": "dependabot/npm_and_yarn/minor-and-patch-c954d5615d",
-    "event": "pull_request",
-    "status": "completed",
-    "conclusion": "failure",
-    "created_at": "2026-12-06T10:38:44Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/47639546317",
-    "sha": "21a2236"
    }
   ],
   "issues": [
+   {
+    "number": 34,
+    "title": "Experiment: Relax-Ausbildungsablauf in zwei echten Praxiseinheiten prüfen",
+    "created_at": "2026-12-10T13:13:41Z",
+    "updated_at": "2026-12-10T13:13:41Z",
+    "labels": [],
+    "url": "https://github.com/Vital-OS/relax-dev/issues/34",
+    "author": "nimmsel23"
+   },
    {
     "number": 31,
     "title": "Impeccable init: PRODUCT.md für Relax erstellen",
