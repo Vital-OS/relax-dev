@@ -1,3 +1,4 @@
+import { CLOUD_MODE } from './lib/cloudMode.js'
 // Standalone: same-origin (Vite-Proxy :5903 → Coach :9150). Embedded in der
 // vitalos-Shell setzt der RelaxApp-Wrapper window.__RELAX_API_BASE__ = '/relax-api'.
 const BASE = import.meta.env.VITE_API_BASE
@@ -5,7 +6,7 @@ const BASE = import.meta.env.VITE_API_BASE
   || (typeof window !== 'undefined' && window.location.pathname.startsWith('/relax/') ? '/relax-api' : '')
   || ''
 
-export const api = {
+const localApi = {
   fetch(path, options = {}) {
     return fetch(BASE + path, options)
   },
@@ -54,3 +55,11 @@ export function downloadText(filename, text, mime = 'text/plain;charset=utf-8') 
   a.remove()
   URL.revokeObjectURL(url)
 }
+
+export const api = CLOUD_MODE
+  ? {
+      async get(path) { return (await import('./lib/db/firestore/appData.js')).cloudGet(path) },
+      async post(path, data) { return (await import('./lib/db/firestore/appData.js')).cloudPost(path, data) },
+      async fetch() { throw new Error('Dieser Bereich benötigt den lokalen Coach-Zugang.') },
+    }
+  : localApi

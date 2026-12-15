@@ -1,3 +1,4 @@
+import { CLOUD_MODE } from '../lib/cloudMode.js'
 import { useEffect, useMemo, useState } from 'react'
 import { storeGated } from '../components/StoreGate.jsx'
 import { BookOpen, ClipboardList, Download, Upload, Plus, Check, Play, Pause, SkipBack, SkipForward, Square } from 'lucide-react'
@@ -302,8 +303,7 @@ function Ausbildung({ onNavigate }) {
     downloadText(`entspannungstrainer-praxis-${localToday()}.csv`, rows.map(row => row.map(csvCell).join(';')).join('\r\n'), 'text/csv;charset=utf-8')
   }
 
-  function exportModuleBackup() {
-    try {
+  function createModuleBackup() {
       const data = {
         [STORAGE_KEY]: plan,
         [CASE_STORAGE_KEY]: casePlan,
@@ -314,7 +314,12 @@ function Ausbildung({ onNavigate }) {
         [TEACHING_SCRIPT_KEY]: localStorage.getItem(TEACHING_SCRIPT_KEY) || '',
         [PRANAYAMA_ASSIGNMENT_KEY]: JSON.parse(localStorage.getItem(PRANAYAMA_ASSIGNMENT_KEY) || 'null'),
       }
-      const backup = { format: MODULE_BACKUP_FORMAT, version: 2, exportedAt: new Date().toISOString(), data }
+      return { format: MODULE_BACKUP_FORMAT, version: 2, exportedAt: new Date().toISOString(), data }
+  }
+
+  function exportModuleBackup() {
+    try {
+      const backup = createModuleBackup()
       downloadText(`relax-ausbildung-arbeitsstand-${localToday()}.json`, JSON.stringify(backup, null, 2), 'application/json;charset=utf-8')
       notify('Ausbildungs-Arbeitsstand exportiert.')
     } catch {
@@ -333,6 +338,13 @@ function Ausbildung({ onNavigate }) {
     }
     try {
       const backup = normalizeModuleBackup(JSON.parse(await file.text()), LEARNING_CHECK.length)
+      restoreModuleBackup(backup)
+    } catch {
+      notify('Datei ungültig oder konnte nicht gespeichert werden. Der vorhandene Arbeitsstand blieb erhalten.')
+    }
+  }
+
+  function restoreModuleBackup(backup) {
       if (!backup) throw new Error('invalid backup')
       if (!window.confirm('Dieser Ausbildungs-Arbeitsstand ersetzt die lokalen Arbeitsblätter und den Timer auf diesem Gerät. Der formale Praxisnachweis bleibt separat. Fortfahren?')) return
       const previous = Object.fromEntries(MODULE_BACKUP_KEYS.map(key => [key, localStorage.getItem(key)]))
@@ -350,9 +362,24 @@ function Ausbildung({ onNavigate }) {
         throw error
       }
       window.location.reload()
-    } catch {
-      notify('Datei ungültig oder konnte nicht gespeichert werden. Der vorhandene Arbeitsstand blieb erhalten.')
-    }
+  }
+
+  async function transferCloudBackup(restore) {
+    if (!navigator.onLine) { notify('Für den Gerätewechsel bitte eine Internetverbindung herstellen.'); return }
+    setSaving(true)
+    try {
+      const { loadModuleBackup, saveModuleBackup } = await import('../lib/db/firestore/appData.js')
+      if (restore) {
+        const backup = normalizeModuleBackup(await loadModuleBackup(), LEARNING_CHECK.length)
+        if (!backup) { notify('Noch kein gültiger Arbeitsstand im Konto gesichert.'); return }
+        restoreModuleBackup(backup)
+      } else {
+        if (!window.confirm('Den im Konto gesicherten Arbeitsstand durch diesen Stand ersetzen?')) return
+        await saveModuleBackup(createModuleBackup())
+        notify('Arbeitsstand im Konto gesichert. Auf dem anderen Gerät „Aus Konto laden“ wählen.')
+      }
+    } catch { notify('Übertragung fehlgeschlagen. Dein lokaler Arbeitsstand bleibt erhalten; bitte erneut versuchen.') }
+    finally { setSaving(false) }
   }
 
   function exportTrainingPlan() {
@@ -470,6 +497,11 @@ function Ausbildung({ onNavigate }) {
           <button type="button" onClick={exportModuleBackup} className="shrink-0 inline-flex items-center gap-2 rounded-xl px-3 py-2.5 text-xs font-bold" style={{ background: 'var(--accent)', color: 'var(--bg2)' }}><Download size={15} /> Sichern</button>
         </div>
         <label htmlFor="module-backup-file" className="mt-3 inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-bold" style={{ borderColor: 'var(--line)', color: 'var(--accent)' }}><Upload size={16} /> Sicherung wiederherstellen</label>
+        {CLOUD_MODE && <div className="mt-3 flex flex-wrap gap-2">
+          <button type="button" disabled={saving} onClick={() => transferCloudBackup(false)} className="min-h-11 rounded-xl border px-4 py-2 text-sm font-bold" style={{ borderColor: 'var(--line)' }}>Im Konto sichern</button>
+          <button type="button" disabled={saving} onClick={() => transferCloudBackup(true)} className="min-h-11 rounded-xl border px-4 py-2 text-sm font-bold" style={{ borderColor: 'var(--line)' }}>Aus Konto laden</button>
+          <p className="text-xs" style={{ color: 'var(--muted)' }}>Arbeitsblätter werden auf diesem Gerät bearbeitet. Vor dem Gerätewechsel im Konto sichern und auf dem anderen Gerät laden. Praxis und Journal synchronisieren automatisch.</p>
+        </div>}
         <input id="module-backup-file" type="file" accept="application/json,.json" onChange={importModuleBackup} className="sr-only" />
         <p className="mt-2 text-[11px] leading-relaxed" style={{ color: 'var(--dim)' }}>Die Datei enthält persönliche Texte und bleibt in deiner Verantwortung. Der formale Praxisnachweis wird separat im Relax-Session-Speicher geführt und nicht importiert.</p>
       </section>

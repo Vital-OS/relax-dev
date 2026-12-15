@@ -4,6 +4,8 @@ import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import { resolve, dirname } from 'path'
 import { fileURLToPath } from 'url'
+import { readdirSync, readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const BACKEND = process.env.VITE_COACH_API_URL || 'http://127.0.0.1:9150'
@@ -23,7 +25,8 @@ function fixRolldownPreloadMarker() {
   }
 }
 
-export default defineConfig(({ command }) => ({
+export default defineConfig(({ command, mode }) => ({
+  define: { __RELAX_CLOUD__: JSON.stringify(command === 'build' && mode !== 'local') },
   // Tailscale Serve/Funnel mounts this dev server beneath /relax/. Vite's
   // injected HMR client must use that prefix too; production builds stay
   // relative so the Firebase PWA remains mountable under any path.
@@ -32,7 +35,7 @@ export default defineConfig(({ command }) => ({
     alias: {
       // Standalone-Default: API wird von Coach :9150 bereitgestellt. Im vitalos-Firebase-Build biegt
       // die Shell '@db' auf shell/db/relax.js → firestore/sessions.js um.
-      '@db': resolve(__dirname, 'src/lib/db/index.js'),
+      '@db': resolve(__dirname, command === 'build' && mode !== 'local' ? 'src/lib/db/index.firestore.js' : 'src/lib/db/index.js'),
     },
   },
   plugins: [vosChangelog({ appId: 'relax', appName: 'Entspannungstrainer', accent: '#fb923c' }),
@@ -83,14 +86,25 @@ export default defineConfig(({ command }) => ({
       },
       workbox: {
         importScripts: ['./meditation-reminder.js'],
-        globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
+        globPatterns: [],
+        // glob misses all wildcard matches in the current toolchain. Enumerate
+        // the emitted files so lazy views and index.html really work offline.
+        manifestTransforms: [async entries => {
+          const directory = resolve(__dirname, 'dist')
+          const files = readdirSync(directory, { recursive: true })
+            .filter(file => /\.(js|css|html|ico|png|svg|woff2)$/.test(file) && !/^(sw\.js|workbox-)/.test(file))
+            .map(file => ({ url: file.replaceAll('\\', '/'), revision: createHash('sha256').update(readFileSync(resolve(directory, file))).digest('hex') }))
+          if (!files.some(file => file.url === 'index.html') || !files.some(file => file.url.startsWith('assets/') && file.url.endsWith('.js'))) throw new Error('Incomplete offline app: missing HTML or JavaScript')
+          return { manifest: [...new Map([...entries, ...files].map(entry => [entry.url, entry])).values()], warnings: [] }
+        }],
         navigateFallback: './index.html',
         navigateFallbackDenylist: [/^\/api/, /^\/relax-api/, /^\/session/, /^\/journal/, /^\/stats/, /^\/techniques/, /^\/export/, /^\/theme/, /^\/health/],
       },
     }),
   ],
   server: {
-    port: 5903,
+    host: '127.0.0.1',
+    port: 5173,
     strictPort: true,
     allowedHosts: ['ideapad.tail7a15d6.ts.net'],
     proxy: {
