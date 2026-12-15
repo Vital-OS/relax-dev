@@ -2,6 +2,12 @@
 
 **Simplicity (Owner 2026-11-11):** So simpel wie möglich. Ausnahme nur `vitalos/prod`. CI-Spine: Check auf PR und `master` → Org-Bot mergt grün → Deploy (vos#187).
 
+**Klienten-Gespräch → Workspace (Owner 2026-12-08):** Spricht Daniel über einen
+konkreten Klienten → Substanz in `~/.local/Klienten/<slug>/`, **nicht nur**
+`KLIENT.md` (auch `ANAMNESE.md`, `NOTES-*`/`STRATEGIE-*`, Maps, `client.json`/
+`client.env` je Thema). Coach-Muster → `~/.local/Klienten/COACH.md`. SOT:
+`~/.local/Klienten/AGENTS.md` / `~/AGENTS.md` §5. Nicht nur Chat.
+
 <!-- release-weg:start -->
 ## Release-Weg und Branches (Relax)
 
@@ -30,3 +36,9 @@ Stand 2026-11-30. Entscheid: `org/DECISIONS/2026-11-30-trunk-based-dev-repos.md`
 `__VITE_PRELOAD__` einen Hash; Vite ersetzt nur die Marke und lässt `[]<hash>`
 im Bundle (SyntaxError → Blackscreen, wie bei `vos-6pack.web.app`). Plugin nicht
 entfernen — Relax nutzt `React.lazy` und hat Capacitor-Deps für Native.
+
+## Commit-Nachrichten für das VOS-Changelog
+
+- Formuliere den Titel so, dass Nutzer die sichtbare Änderung ohne Commit-Diff verstehen. Nenne die betroffene Ansicht oder Aktion und das konkrete Ergebnis, etwa `fix(workout): Trainingsentwurf nach Reload wiederherstellen`.
+- Verwende `feat` für neue Funktionen und `fix` für Fehlerkorrekturen. Kennzeichne reine Technik- oder Doku-Änderungen entsprechend, damit sie aus dem Changelog herausgefiltert werden können.
+- Prüfe bei einem Squash den endgültigen Commit-Titel auf `master`. Der Changelog übernimmt die Titel der dort veröffentlichten Änderungen.
