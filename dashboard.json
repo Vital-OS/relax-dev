@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-23T11:47:15+00:00",
+  "generated_at": "2026-12-23T12:59:26+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-22T12:00:37Z",
+   "pushed_at": "2026-12-23T12:59:02Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -18,13 +18,19 @@
   "branches": {
    "main": "master",
    "has_dev": false,
-   "master_head": "e4e9cc2 2026-12-15T14:55:08+01:00"
+   "master_head": "a6f041b 2026-12-23T13:58:59+01:00"
   },
   "work": {
    "branch": "master",
-   "sha": "e4e9cc29152ddf6bd4c2e2ac173be732ca00be90"
+   "sha": "a6f041b8f01b381ab2920373ed9f0c60dec8304d"
   },
   "commits": [
+   {
+    "sha": "a6f041b",
+    "date": "2026-12-23T13:58:59+01:00",
+    "author": "nimmsel23",
+    "subject": "fix: FastAPI Request für SPA-Fallback importieren (#38)"
+   },
    {
     "sha": "e4e9cc2",
     "date": "2026-12-15T14:55:08+01:00",
@@ -138,12 +144,6 @@
     "date": "2026-12-01T11:06:47+01:00",
     "author": "Alpha",
     "subject": "feat: add opt-in morning meditation service worker reminders"
-   },
-   {
-    "sha": "fb14636",
-    "date": "2026-11-30T21:43:30Z",
-    "author": "nimmsel23",
-    "subject": "ci: trunk-based master, retire dev promote and extra bots (#20)"
    }
   ],
   "activity": [
@@ -229,10 +229,50 @@
    },
    {
     "day": "2026-12-23",
-    "n": 0
+    "n": 1
    }
   ],
   "workflows": [
+   {
+    "name": "Check (Relax)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-23T12:59:03Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51338109007",
+    "sha": "a6f041b"
+   },
+   {
+    "name": "Live Deploy (Relax master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-23T12:59:03Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51338109002",
+    "sha": "a6f041b"
+   },
+   {
+    "name": "Check (Relax)",
+    "branch": "fix/spa-request-import",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T12:57:38Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51337850546",
+    "sha": "62f4b8f"
+   },
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "fix/spa-request-import",
+    "event": "pull_request_target",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T12:57:37Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51337845486",
+    "sha": "62f4b8f"
+   },
    {
     "name": "CI-Heilung (rote Läufe wiederholen)",
     "branch": "master",
@@ -284,26 +324,6 @@
     "sha": "75141b6"
    },
    {
-    "name": "Check (Relax)",
-    "branch": "master",
-    "event": "push",
-    "status": "completed",
-    "conclusion": "failure",
-    "created_at": "2026-12-16T23:42:19Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/49934173409",
-    "sha": "e4e9cc2"
-   },
-   {
-    "name": "Live Deploy (Relax master)",
-    "branch": "master",
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-16T23:42:19Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/49934173334",
-    "sha": "e4e9cc2"
-   },
-   {
     "name": "Org-Bot (PR anlegen & mergen)",
     "branch": "vibe/dashboard-engine-cutover",
     "event": "pull_request_target",
@@ -311,16 +331,6 @@
     "conclusion": "success",
     "created_at": "2026-12-15T03:48:41Z",
     "url": "https://github.com/Vital-OS/relax-dev/actions/runs/49457978301",
-    "sha": "50be57c"
-   },
-   {
-    "name": "Check (Relax)",
-    "branch": "vibe/dashboard-engine-cutover",
-    "event": "pull_request",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-14T10:28:44Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/49265321767",
     "sha": "50be57c"
    }
   ],
@@ -393,15 +403,8 @@
   }
  },
  "assessment": {
-  "status": "red",
-  "signals": [
-   {
-    "level": "red",
-    "key": "ci:Check (Relax):master",
-    "text": "„Check (Relax)“ auf master ist rot (failure, e4e9cc2)",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/49934173409"
-   }
-  ],
+  "status": "green",
+  "signals": [],
   "ai": null,
   "ai_at": null
  },
