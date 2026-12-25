@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-24T11:54:10+00:00",
+  "generated_at": "2026-12-25T11:45:44+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-23T12:59:32Z",
+   "pushed_at": "2026-12-24T11:54:15Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -148,10 +148,6 @@
   ],
   "activity": [
    {
-    "day": "2026-12-04",
-    "n": 0
-   },
-   {
     "day": "2026-12-05",
     "n": 2
    },
@@ -230,6 +226,10 @@
    {
     "day": "2026-12-24",
     "n": 0
+   },
+   {
+    "day": "2026-12-25",
+    "n": 0
    }
   ],
   "workflows": [
@@ -239,8 +239,8 @@
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-24T10:10:16Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51562688521",
+    "created_at": "2026-12-25T10:13:26Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51768679368",
     "sha": "a6f041b"
    },
    {
@@ -249,8 +249,8 @@
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-24T08:58:43Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51550626890",
+    "created_at": "2026-12-25T09:10:42Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51760755321",
     "sha": "a6f041b"
    },
    {
@@ -387,7 +387,7 @@
    {
     "level": "yellow",
     "key": "pr:36",
-    "text": "PR #36 seit 8 Tagen offen: ci: bump vite from 8.3.6 to 8.3.7",
+    "text": "PR #36 seit 9 Tagen offen: ci: bump vite from 8.3.6 to 8.3.7",
     "url": "https://github.com/Vital-OS/relax-dev/pull/36"
    }
   ],
