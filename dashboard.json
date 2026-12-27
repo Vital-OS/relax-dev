@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-27T11:24:05+00:00",
+  "generated_at": "2026-12-27T21:07:46+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-26T11:14:30Z",
+   "pushed_at": "2026-12-27T21:07:27Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -18,13 +18,19 @@
   "branches": {
    "main": "master",
    "has_dev": false,
-   "master_head": "a6f041b 2026-12-23T13:58:59+01:00"
+   "master_head": "d3a9926 2026-12-27T21:07:25Z"
   },
   "work": {
    "branch": "master",
-   "sha": "a6f041b8f01b381ab2920373ed9f0c60dec8304d"
+   "sha": "d3a99261c617c19fc4b140325fefc3f90f555bab"
   },
   "commits": [
+   {
+    "sha": "d3a9926",
+    "date": "2026-12-27T21:07:25Z",
+    "author": "Daniel Nimmrichter",
+    "subject": "feat(android): signierte Release-APK/AAB per CI, eigenes Icon, Launcher-Name Relax (#39)"
+   },
    {
     "sha": "a6f041b",
     "date": "2026-12-23T13:58:59+01:00",
@@ -138,18 +144,12 @@
     "date": "2026-12-01T11:24:57+01:00",
     "author": "Alpha",
     "subject": "Merge master CI migration and keep RESULTS local"
-   },
-   {
-    "sha": "d1d9338",
-    "date": "2026-12-01T11:06:47+01:00",
-    "author": "Alpha",
-    "subject": "feat: add opt-in morning meditation service worker reminders"
    }
   ],
   "activity": [
    {
     "day": "2026-12-07",
-    "n": 2
+    "n": 0
    },
    {
     "day": "2026-12-08",
@@ -229,19 +229,39 @@
    },
    {
     "day": "2026-12-27",
-    "n": 0
+    "n": 1
    }
   ],
   "workflows": [
    {
-    "name": "CI-Heilung (rote Läufe wiederholen)",
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "claude/android-release",
+    "event": "pull_request_target",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-27T21:07:32Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52171646987",
+    "sha": "281616e"
+   },
+   {
+    "name": "Check (Relax)",
     "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-27T10:01:49Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52091896510",
-    "sha": "a6f041b"
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-27T21:07:28Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52171639814",
+    "sha": "d3a9926"
+   },
+   {
+    "name": "Live Deploy (Relax master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-27T21:07:28Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52171639787",
+    "sha": "d3a9926"
    },
    {
     "name": "Org-Bot (PR anlegen & mergen)",
@@ -249,29 +269,29 @@
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-27T09:30:32Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52088403160",
+    "created_at": "2026-12-27T21:06:57Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52171573943",
+    "sha": "a6f041b"
+   },
+   {
+    "name": "CI-Heilung (rote Läufe wiederholen)",
+    "branch": "master",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-27T16:54:03Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52140861503",
     "sha": "a6f041b"
    },
    {
     "name": "Check (Relax)",
-    "branch": "master",
-    "event": "push",
+    "branch": "claude/android-release",
+    "event": "pull_request",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-23T12:59:03Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51338109007",
-    "sha": "a6f041b"
-   },
-   {
-    "name": "Live Deploy (Relax master)",
-    "branch": "master",
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-23T12:59:03Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51338109002",
-    "sha": "a6f041b"
+    "created_at": "2026-12-27T16:51:48Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52140586380",
+    "sha": "281616e"
    },
    {
     "name": "Check (Relax)",
@@ -357,7 +377,7 @@
    {
     "level": "yellow",
     "key": "pr:36",
-    "text": "PR #36 seit 10 Tagen offen: ci: bump vite from 8.3.6 to 8.3.7",
+    "text": "PR #36 seit 11 Tagen offen: ci: bump vite from 8.3.6 to 8.3.7",
     "url": "https://github.com/Vital-OS/relax-dev/pull/36"
    }
   ],
