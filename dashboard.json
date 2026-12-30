@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-30T12:12:26+00:00",
+  "generated_at": "2026-12-30T13:40:15+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-29T12:59:52Z",
+   "pushed_at": "2026-12-30T13:39:51Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -18,13 +18,19 @@
   "branches": {
    "main": "master",
    "has_dev": false,
-   "master_head": "d3a9926 2026-12-27T21:07:25Z"
+   "master_head": "18753c5 2026-12-30T14:39:28+01:00"
   },
   "work": {
    "branch": "master",
-   "sha": "d3a99261c617c19fc4b140325fefc3f90f555bab"
+   "sha": "18753c55e5fdfe84dfc77cf0aeed6d5a8b47da13"
   },
   "commits": [
+   {
+    "sha": "18753c5",
+    "date": "2026-12-30T14:39:28+01:00",
+    "author": "nimmsel23",
+    "subject": "docs: map Relax architecture and Firebase hosting"
+   },
    {
     "sha": "d3a9926",
     "date": "2026-12-27T21:07:25Z",
@@ -138,12 +144,6 @@
     "date": "2026-12-01T11:25:35+01:00",
     "author": "nimmsel23",
     "subject": "Merge pull request #21 from Vital-OS/dev"
-   },
-   {
-    "sha": "a80b14e",
-    "date": "2026-12-01T11:24:57+01:00",
-    "author": "Alpha",
-    "subject": "Merge master CI migration and keep RESULTS local"
    }
   ],
   "activity": [
@@ -229,10 +229,30 @@
    },
    {
     "day": "2026-12-30",
-    "n": 0
+    "n": 1
    }
   ],
   "workflows": [
+   {
+    "name": "Live Deploy (Relax master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-30T13:39:54Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52761781651",
+    "sha": "18753c5"
+   },
+   {
+    "name": "Check (Relax)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-30T13:39:54Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52761781604",
+    "sha": "18753c5"
+   },
    {
     "name": "Org-Bot (PR anlegen & mergen)",
     "branch": "master",
@@ -262,26 +282,6 @@
     "created_at": "2026-12-27T21:07:32Z",
     "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52171646987",
     "sha": "281616e"
-   },
-   {
-    "name": "Check (Relax)",
-    "branch": "master",
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-27T21:07:28Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52171639814",
-    "sha": "d3a9926"
-   },
-   {
-    "name": "Live Deploy (Relax master)",
-    "branch": "master",
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-27T21:07:28Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52171639787",
-    "sha": "d3a9926"
    },
    {
     "name": "Check (Relax)",
