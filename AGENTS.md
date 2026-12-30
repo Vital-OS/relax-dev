@@ -1,5 +1,14 @@
 # AGENTS.md — Relax
 
+## Dokumentationspflicht
+
+Jede Änderung und Erweiterung muss im selben Commit in der fachlich passenden
+Dokumentation beschrieben und von hier aus intuitiv verlinkt werden. Der Einstieg
+ist [ARCHITECTURE.md](ARCHITECTURE.md); es beschreibt Knowledge Base und Vault-
+Integration. Firebase Hosting-Konfiguration und Ziele stehen in
+[FIREBASE.md](FIREBASE.md) und werden durch `firebase.json` sowie `.firebaserc`
+konkret festgelegt. Dieses Repo definiert keine Cloud Functions.
+
 **Simplicity (Owner 2026-11-11):** So simpel wie möglich. Ausnahme nur `vitalos/prod`. CI-Spine: Check auf PR und `master` → Org-Bot mergt grün → Deploy (vos#187).
 
 **Klienten-Gespräch → Workspace (Owner 2026-12-08):** Spricht Daniel über einen

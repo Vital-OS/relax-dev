@@ -1,5 +1,9 @@
 # Knowledge Base & Vault Integration Architecture
 
+> Dokumentationsnavigation: Diese Datei beschreibt Knowledge Base und Vault-
+> Integration. Firebase Hosting steht in [FIREBASE.md](FIREBASE.md); die
+> konkreten Deploy-Ziele stehen in `firebase.json` und `.firebaserc`.
+
 ## Overview
 The `relax-dev` project utilizes a hybrid knowledge management system:
 1.  **Formal Knowledge Base (KB):** Structured data (molecules, substances, interactions) stored in YAML files, migrated and served via SQLite (`data/kb.db`).
