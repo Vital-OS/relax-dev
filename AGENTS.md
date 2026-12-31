@@ -2,7 +2,7 @@
 
 ## Dokumentationspflicht
 
-[Ausbildung und Methodenkarten zu TRE und Bioenergetik](ARCHITECTURE.md#ausbildung--methoden)
+[Ausbildung und Methodenkarten zu Reich, Lowen und TRE](ARCHITECTURE.md#ausbildung--methoden)
 
 Jede Änderung und Erweiterung muss im selben Commit in der fachlich passenden
 Dokumentation beschrieben und von hier aus intuitiv verlinkt werden. Der Einstieg
