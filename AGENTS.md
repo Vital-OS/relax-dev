@@ -2,6 +2,8 @@
 
 ## Dokumentationspflicht
 
+[Ausbildung und Methodenkarten zu TRE und Bioenergetik](ARCHITECTURE.md#ausbildung--methoden)
+
 Jede Änderung und Erweiterung muss im selben Commit in der fachlich passenden
 Dokumentation beschrieben und von hier aus intuitiv verlinkt werden. Der Einstieg
 ist [ARCHITECTURE.md](ARCHITECTURE.md); es beschreibt Knowledge Base und Vault-

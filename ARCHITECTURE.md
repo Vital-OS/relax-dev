@@ -181,3 +181,7 @@ class AIEnricher {
     // Prompts Gemini: "Describe this biochemical cascade"
 }
 ```
+
+## Ausbildung → Methoden
+
+Die durchsuchbaren Karten in `src/views/Ausbildung.data.js` enthalten ergänzend zu den Kursunterlagen TRE nach David Berceli und Bioenergetik nach Alexander Lowen. Die Suche behandelt „TRE“ als ganzes Wort und findet die Karten auch über „Zittern“ bzw. „Grounding“. Beide sind als Zusatzwissen ohne feste Übungsdauer gekennzeichnet. Die Karten erläutern Grenzen und bieten Reflexionsfragen. Die Wahrnehmungsübung im Sitzen dient dem Kennenlernen von Bodenkontakt.

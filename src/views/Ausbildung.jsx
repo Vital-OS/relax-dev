@@ -200,7 +200,12 @@ function Ausbildung({ onNavigate }) {
     { label: 'Ernährungskapitel vollständig bearbeitet', done: ['foodIdeas', 'brainFood', 'powerFood', 'soulFood', 'recipeIdeas', 'naturalProducts', 'supplementNotes'].every(key => Boolean(casePlan[key]?.trim())) },
   ]
   const caseProgressCount = caseProgress.filter(item => item.done).length
-  const matchingMethods = METHODS.filter(item => `${item.name} ${item.focus} ${item.practice} ${item.source}`.toLocaleLowerCase('de-AT').includes(methodQuery.trim().toLocaleLowerCase('de-AT')))
+  const query = methodQuery.trim().toLocaleLowerCase('de-AT')
+  const matchingMethods = METHODS.filter(item => {
+    const text = `${item.name} ${item.focus} ${item.practice} ${item.source}`.toLocaleLowerCase('de-AT')
+    // Das Kürzel TRE soll nicht auch „Stress“ finden.
+    return query === 'tre' ? /\btre\b/.test(text) : text.includes(query)
+  })
 
   function notify(text) { setMessage(text); window.setTimeout(() => setMessage(''), 2400) }
   function updateBlock(id, patch) { setPlan(current => ({ ...current, blocks: current.blocks.map(block => block.id === id ? { ...block, ...patch } : block) })) }
