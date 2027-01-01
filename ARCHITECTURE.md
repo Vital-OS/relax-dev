@@ -181,3 +181,7 @@ class AIEnricher {
     // Prompts Gemini: "Describe this biochemical cascade"
 }
 ```
+
+## Ausbildung → Methoden
+
+Die Karten in `src/views/Ausbildung.data.js` beginnen beim Thema Körperpsychotherapie mit Wilhelm Reichs Charakteranalyse und Vegetotherapie. Es folgen die Bioenergetische Analyse seines Schülers Alexander Lowen und die Übungsfolge TRE nach David Berceli. Die Reihenfolge dient der historischen Orientierung. Eine direkte Lehrlinie bis Berceli wird nicht vorausgesetzt. Die Suche behandelt „TRE“ als ganzes Wort.
