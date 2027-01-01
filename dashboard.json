@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-12-31T12:40:23+00:00",
+  "generated_at": "2027-01-01T00:48:32+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2026-12-30T13:40:20Z",
+   "pushed_at": "2027-01-01T00:48:08Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -18,13 +18,19 @@
   "branches": {
    "main": "master",
    "has_dev": false,
-   "master_head": "18753c5 2026-12-30T14:39:28+01:00"
+   "master_head": "c6d22ba 2027-01-01T00:48:06Z"
   },
   "work": {
    "branch": "master",
-   "sha": "18753c55e5fdfe84dfc77cf0aeed6d5a8b47da13"
+   "sha": "c6d22ba7574de341b951fec3eca34fcb75f6e488"
   },
   "commits": [
+   {
+    "sha": "c6d22ba",
+    "date": "2027-01-01T00:48:06Z",
+    "author": "vitalos-org-bot[bot]",
+    "subject": "feat(ausbildung): TRE und Bioenergetik nach Lowen in der Methodensuche ergänzen (#40)"
+   },
    {
     "sha": "18753c5",
     "date": "2026-12-30T14:39:28+01:00",
@@ -138,19 +144,9 @@
     "date": "2026-12-05T15:34:07Z",
     "author": "nimmsel23",
     "subject": "fix(ci): Dashboard-Engine auf Vital-OS cutovern (#23)"
-   },
-   {
-    "sha": "e9ef21e",
-    "date": "2026-12-01T11:25:35+01:00",
-    "author": "nimmsel23",
-    "subject": "Merge pull request #21 from Vital-OS/dev"
    }
   ],
   "activity": [
-   {
-    "day": "2026-12-11",
-    "n": 0
-   },
    {
     "day": "2026-12-12",
     "n": 0
@@ -230,17 +226,51 @@
    {
     "day": "2026-12-31",
     "n": 0
+   },
+   {
+    "day": "2027-01-01",
+    "n": 1
    }
   ],
   "workflows": [
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "codex/tre-bioenergetik",
+    "event": "pull_request_target",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-01T00:48:13Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53064619453",
+    "sha": "eaa78d3"
+   },
+   {
+    "name": "Check (Relax)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2027-01-01T00:48:09Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53064612517",
+    "sha": "c6d22ba"
+   },
+   {
+    "name": "Live Deploy (Relax master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2027-01-01T00:48:09Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53064612509",
+    "sha": "c6d22ba"
+   },
    {
     "name": "Org-Bot (PR anlegen & mergen)",
     "branch": "master",
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-31T11:15:05Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52954592558",
+    "created_at": "2027-01-01T00:47:52Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53064580891",
     "sha": "18753c5"
    },
    {
@@ -249,29 +279,29 @@
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-31T09:14:18Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52937755950",
-    "sha": "18753c5"
-   },
-   {
-    "name": "Live Deploy (Relax master)",
-    "branch": "master",
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-30T13:39:54Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52761781651",
+    "created_at": "2026-12-31T22:49:05Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53050974581",
     "sha": "18753c5"
    },
    {
     "name": "Check (Relax)",
-    "branch": "master",
-    "event": "push",
+    "branch": "codex/tre-bioenergetik",
+    "event": "pull_request",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-30T13:39:54Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52761781604",
-    "sha": "18753c5"
+    "created_at": "2026-12-31T22:46:45Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53050706631",
+    "sha": "eaa78d3"
+   },
+   {
+    "name": "Preview (Relax)",
+    "branch": "codex/tre-bioenergetik",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-31T22:46:45Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53050706607",
+    "sha": "eaa78d3"
    },
    {
     "name": "Org-Bot (PR anlegen & mergen)",
@@ -292,26 +322,6 @@
     "created_at": "2026-12-27T16:51:48Z",
     "url": "https://github.com/Vital-OS/relax-dev/actions/runs/52140586380",
     "sha": "281616e"
-   },
-   {
-    "name": "Check (Relax)",
-    "branch": "fix/spa-request-import",
-    "event": "pull_request",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-23T12:57:38Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51337850546",
-    "sha": "62f4b8f"
-   },
-   {
-    "name": "Org-Bot (PR anlegen & mergen)",
-    "branch": "fix/spa-request-import",
-    "event": "pull_request_target",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-23T12:57:37Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/51337845486",
-    "sha": "62f4b8f"
    }
   ],
   "issues": [
