@@ -185,3 +185,11 @@ class AIEnricher {
 ## Ausbildung → Methoden
 
 Die Karten in `src/views/Ausbildung.data.js` beginnen beim Thema Körperpsychotherapie mit Wilhelm Reichs Charakteranalyse und Vegetotherapie. Es folgen die Bioenergetische Analyse seines Schülers Alexander Lowen und die Übungsfolge TRE nach David Berceli. Die Reihenfolge dient der historischen Orientierung. Eine direkte Lehrlinie bis Berceli wird nicht vorausgesetzt. Die Suche behandelt „TRE“ als ganzes Wort.
+
+### Wilhelm Reich
+
+Die Methodenkarte öffnet „Körperarbeit“ mit einem durchgängigen Fallbeispiel zu Charakteranalyse, Muskelpanzer, Vegetotherapie und vegetativen Reaktionen. Der Abschluss führt über die bestehende Methodenroute zu Lowens Grounding. Der zweite Tab „Freud & Orgon“ ordnet die Wiener Jahre, die Konflikte bis 1934, die „Rede an den kleinen Mann“ und die spätere US-Kontroverse bis zur Haft 1957 getrennt ein und verlinkt Quellen. Die Methodensuche berücksichtigt die historischen Abschnitte im Feld `history`.
+
+### Alexander Lowen
+
+Die Methodenkarte verbindet das Gesprächsbeispiel bei Reich mit Grounding, Atmung, Vibration und Ausdruck. `src/views/lowenExercises.js` enthält sechs vereinfachte Beispiele für Relax. Ihre Titel sind durchsuchbar. `LowenPractice.jsx` zeigt zunächst die Sitzvarianten und die offene Grounding-Anleitung. Der Wechsel der Körperposition gilt für alle sechs Anleitungen und wird nur bis zum Verlassen der Karte gespeichert. Die fachliche Einordnung folgt nach den Übungen.

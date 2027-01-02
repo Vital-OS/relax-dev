@@ -1,3 +1,5 @@
+import LowenPractice from './LowenPractice.jsx'
+import { lowenExercises } from './lowenExercises.js'
 import { CLOUD_MODE } from '../lib/cloudMode.js'
 import { useEffect, useMemo, useState } from 'react'
 import { storeGated } from '../components/StoreGate.jsx'
@@ -68,6 +70,55 @@ function practiceDescription(item) {
 }
 
 const getCompleteRelaxSessionHistory = () => loadPracticeHistory(getRelaxSessionHistory)
+
+const lowenMethod = METHODS.find(item => item.name === 'Bioenergetik nach Alexander Lowen')
+const lowenTopics = lowenExercises.map(item => item.title).join(' ')
+
+function MethodReading({ method, onSelect, children }) {
+  if (!method.history) return children
+  return <ReichTabs history={method.history} onSelect={onSelect}>{children}</ReichTabs>
+}
+
+function ReichTabs({ history, onSelect, children }) {
+  const [active, setActive] = useState(0)
+  const lowen = lowenMethod
+  function changeTab(event, index) {
+    const next = { ArrowRight: 1 - index, ArrowLeft: 1 - index, Home: 0, End: 1 }[event.key]
+    if (next === undefined) return
+    event.preventDefault()
+    setActive(next)
+    event.currentTarget.parentElement.children[next].focus()
+  }
+  return <>
+    <div role="tablist" aria-label="Wilhelm Reich" className="mt-4 flex gap-1 rounded-xl p-1" style={{ background: 'var(--bg2)' }}>
+      {['Körperarbeit', 'Freud & Orgon'].map((label, index) => (
+        <button key={label} type="button" role="tab" id={`reich-tab-${index}`} aria-controls={`reich-panel-${index}`}
+          aria-selected={active === index} tabIndex={active === index ? 0 : -1}
+          onClick={() => setActive(index)} onKeyDown={event => changeTab(event, index)}
+          className="flex-1 rounded-lg px-2 py-3 text-xs font-bold"
+          style={active === index ? { background: 'var(--accent)', color: 'var(--bg2)' } : { color: 'var(--muted)' }}>
+          {label}
+        </button>
+      ))}
+    </div>
+    <div role="tabpanel" tabIndex={0} id="reich-panel-0" aria-labelledby="reich-tab-0" hidden={active !== 0}>
+      {children}
+      {lowen && <button type="button" className="mt-3 py-2 text-sm font-bold" style={{ color: 'var(--accent)' }} onClick={() => onSelect(lowen)}>Weiter zu Lowens Bioenergetik →</button>}
+    </div>
+    <div role="tabpanel" tabIndex={0} id="reich-panel-1" aria-labelledby="reich-tab-1" hidden={active !== 1} className="mt-4 space-y-4">
+      {history.map(([heading, text]) => <section key={heading}>
+        <h3 className="text-sm font-bold">{heading}</h3>
+        <p className="mt-1 text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>{text}</p>
+      </section>)}
+      <div className="flex flex-col gap-2 text-xs underline" style={{ color: 'var(--accent)' }}>
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10108179/" target="_blank" rel="noreferrer">Fachartikel · Wilhelm Reich and Sexology from Below</a>
+        <a href="https://wilhelmreichmuseum.org/product/listen-little-man/" target="_blank" rel="noreferrer">Wilhelm Reich Museum · Listen, Little Man!</a>
+        <a href="https://www.britannica.com/biography/Wilhelm-Reich" target="_blank" rel="noreferrer">Britannica · Wilhelm Reich</a>
+        <a href="https://law.justia.com/cases/federal/appellate-courts/F2/239/134/108394/" target="_blank" rel="noreferrer">US-Berufungsgericht · Reich v. United States (1957)</a>
+      </div>
+    </div>
+  </>
+}
 
 function Ausbildung({ onNavigate }) {
   const [{ section, method }, setRoute] = useState(readTrainingRoute)
@@ -202,7 +253,7 @@ function Ausbildung({ onNavigate }) {
   const caseProgressCount = caseProgress.filter(item => item.done).length
   const query = methodQuery.trim().toLocaleLowerCase('de-AT')
   const matchingMethods = METHODS.filter(item => {
-    const text = `${item.name} ${item.focus} ${item.practice} ${item.source}`.toLocaleLowerCase('de-AT')
+    const text = `${item === lowenMethod ? lowenTopics : ''} ${item.history?.flat().join(' ') ?? ''} ${item.name} ${item.focus} ${item.practice} ${item.source}`.toLocaleLowerCase('de-AT')
     // Das Kürzel TRE soll nicht auch „Stress“ finden.
     return query === 'tre' ? /\btre\b/.test(text) : text.includes(query)
   })
@@ -633,10 +684,12 @@ function Ausbildung({ onNavigate }) {
           {method.durationSource && <p className="mt-1 text-[11px] leading-relaxed" style={{ color: 'var(--dim)' }}>Dauerquelle: {method.durationSource}</p>}
           <h2 className="mt-1 text-xl font-black">{method.name}</h2>
           <div className="mt-4 rounded-xl p-3 text-sm font-semibold" style={{ background: 'var(--bg2)' }}>{method.focus}</div>
-          <h3 className="mt-4 text-sm font-bold">Praxisrahmen</h3>
+          <MethodReading method={method} onSelect={selectMethod}>
+          <h3 className="mt-4 text-sm font-bold">{method.history ? 'Eine Szene aus dem Gespräch' : 'Praxisrahmen'}</h3>
           <p className="mt-1 text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>{method.practice}</p>
           <h3 className="mt-4 text-sm font-bold">Anpassung & Selbstbestimmung</h3>
           <p className="mt-1 text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>{method.adapt}</p>
+          {method === lowenMethod && <LowenPractice />}
           {method.name === 'Progressive Muskelrelaxation (PMR)' && (
             <section className="mt-4 rounded-xl border p-4 space-y-3" style={{ background: 'var(--bg2)', borderColor: 'var(--line)' }} aria-label="Geführte PMR-Langform">
               <div className="text-sm font-bold">PMR-Langform · 20 Schritte</div>
@@ -663,6 +716,7 @@ function Ausbildung({ onNavigate }) {
             <div className="mt-3 space-y-3">{method.outline.map(([title, text]) => <div key={title}><div className="text-xs font-bold">{title}</div><p className="mt-0.5 text-xs leading-relaxed" style={{ color: 'var(--muted)' }}>{text}</p></div>)}</div>
             {method.outlineExtra && <><h3 className="mt-5 border-t pt-4 text-sm font-bold" style={{ borderColor: 'var(--line)' }}>{method.outlineExtraTitle}</h3><div className="mt-3 space-y-3">{method.outlineExtra.map(([title, text]) => <div key={title}><div className="text-xs font-bold">{title}</div><p className="mt-0.5 text-xs leading-relaxed" style={{ color: 'var(--muted)' }}>{text}</p></div>)}</div></>}
           </div>}
+          </MethodReading>
           {method.name === 'Entspannungsorientierte Ausdauer' && <div className="mt-4 rounded-xl p-3 text-xs leading-relaxed" style={{ background: 'var(--bg2)', color: 'var(--muted)' }}>Einzelne Entspannungseinheit und allgemeine Bewegungsempfehlung sind verschiedene Größen: Für Erwachsene nennt das österreichische Gesundheitsportal 150–300 Minuten Ausdauerbewegung mit mittlerer Intensität pro Woche sowie muskelkräftigende Übungen an mindestens zwei Tagen. <a href="https://www.gesundheit.gv.at/leben/bewegung/gesund-durch-sport/bewegungsempfehlungen-erwachsene.html" target="_blank" rel="noreferrer" className="font-semibold underline" style={{ color: 'var(--accent)' }}>Österreichische Bewegungsempfehlungen ↗</a></div>}
           <p className="mt-4 border-t pt-3 text-xs" style={{ borderColor: 'var(--line)', color: 'var(--dim)' }}>Ausbildungsbezug: {method.source}. Praxis immer an Person, Tagesform und Qualifikation anpassen.</p>
           <section className="mt-4 rounded-xl border p-4" style={{ borderColor: 'var(--line)', background: 'var(--bg2)' }}>
