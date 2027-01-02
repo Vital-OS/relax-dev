@@ -192,4 +192,4 @@ Die Methodenkarte öffnet „Körperarbeit“ mit einem durchgängigen Fallbeisp
 
 ### Alexander Lowen
 
-Die Methodenkarte verbindet das Gesprächsbeispiel bei Reich mit Grounding, Atmung, Vibration und Ausdruck. `src/views/lowenExercises.js` enthält sechs vereinfachte Beispiele für Relax. Ihre Titel sind durchsuchbar. `LowenPractice.jsx` zeigt zunächst die Sitzvarianten und die offene Grounding-Anleitung. Der Wechsel der Körperposition gilt für alle sechs Anleitungen und wird nur bis zum Verlassen der Karte gespeichert. Die fachliche Einordnung folgt nach den Übungen.
+Die Lowen-Karte stellt Übungen 1–6 einschließlich 5A aus Alexander und Leslie Lowens *The Way to Vibrant Health* in deutscher Zusammenfassung vor. Die Nummern in `src/views/lowenExercises.js` folgen der englischen Ausgabe. Nach dem Bogen verweist die Anleitung zurück auf Übung 1. `LowenPractice.jsx` kennzeichnet zusätzliche Sicherheitshinweise von Relax. Die Titel sind über die Methodensuche erreichbar.
