@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2027-01-02T11:43:27+00:00",
+  "generated_at": "2027-01-02T17:28:05+00:00",
   "repo": "Vital-OS/relax-dev",
   "meta": {
    "name": "relax-dev",
    "description": null,
    "html_url": "https://github.com/Vital-OS/relax-dev",
-   "pushed_at": "2027-01-01T13:08:21Z",
+   "pushed_at": "2027-01-02T17:27:44Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/relax-dev/"
@@ -18,13 +18,19 @@
   "branches": {
    "main": "master",
    "has_dev": false,
-   "master_head": "c6d22ba 2027-01-01T00:48:06Z"
+   "master_head": "db1686f 2027-01-02T17:27:42Z"
   },
   "work": {
    "branch": "master",
-   "sha": "c6d22ba7574de341b951fec3eca34fcb75f6e488"
+   "sha": "db1686fcf7fc7150df5c277642f88d819252c921"
   },
   "commits": [
+   {
+    "sha": "db1686f",
+    "date": "2027-01-02T17:27:42Z",
+    "author": "vitalos-org-bot[bot]",
+    "subject": "feat(ausbildung): Reichs Körperarbeit vertiefen und Freud und Orgon im eigenen Tab erklären (#41)"
+   },
    {
     "sha": "c6d22ba",
     "date": "2027-01-01T00:48:06Z",
@@ -138,12 +144,6 @@
     "date": "2026-12-05T16:59:46+01:00",
     "author": "nimmsel23",
     "subject": "chore(dependabot): monatlich, Sammel-PR, keine Major-Vorschläge, Cooldown 14 Tage (#25)"
-   },
-   {
-    "sha": "7c9e8e4",
-    "date": "2026-12-05T15:34:07Z",
-    "author": "nimmsel23",
-    "subject": "fix(ci): Dashboard-Engine auf Vital-OS cutovern (#23)"
    }
   ],
   "activity": [
@@ -229,18 +229,48 @@
    },
    {
     "day": "2027-01-02",
-    "n": 0
+    "n": 1
    }
   ],
   "workflows": [
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "codex/reich-hintergrund",
+    "event": "pull_request_target",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T17:27:48Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53331968150",
+    "sha": "f271e21"
+   },
+   {
+    "name": "Check (Relax)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2027-01-02T17:27:45Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53331962986",
+    "sha": "db1686f"
+   },
+   {
+    "name": "Live Deploy (Relax master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2027-01-02T17:27:45Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53331962899",
+    "sha": "db1686f"
+   },
    {
     "name": "Org-Bot (PR anlegen & mergen)",
     "branch": "master",
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2027-01-02T10:54:03Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53287349933",
+    "created_at": "2027-01-02T17:27:10Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53331893381",
     "sha": "c6d22ba"
    },
    {
@@ -249,9 +279,29 @@
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2027-01-02T08:22:32Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53271698440",
+    "created_at": "2027-01-02T15:43:31Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53319367454",
     "sha": "c6d22ba"
+   },
+   {
+    "name": "Check (Relax)",
+    "branch": "codex/reich-hintergrund",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T13:49:39Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53306219551",
+    "sha": "f271e21"
+   },
+   {
+    "name": "Preview (Relax)",
+    "branch": "codex/reich-hintergrund",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T13:49:39Z",
+    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53306219531",
+    "sha": "f271e21"
    },
    {
     "name": "Org-Bot (PR anlegen & mergen)",
@@ -262,26 +312,6 @@
     "created_at": "2027-01-01T00:48:13Z",
     "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53064619453",
     "sha": "eaa78d3"
-   },
-   {
-    "name": "Check (Relax)",
-    "branch": "master",
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2027-01-01T00:48:09Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53064612517",
-    "sha": "c6d22ba"
-   },
-   {
-    "name": "Live Deploy (Relax master)",
-    "branch": "master",
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2027-01-01T00:48:09Z",
-    "url": "https://github.com/Vital-OS/relax-dev/actions/runs/53064612509",
-    "sha": "c6d22ba"
    },
    {
     "name": "Check (Relax)",
@@ -387,7 +417,7 @@
    {
     "level": "yellow",
     "key": "pr:36",
-    "text": "PR #36 seit 16 Tagen offen: ci: bump vite from 8.3.6 to 8.3.7",
+    "text": "PR #36 seit 17 Tagen offen: ci: bump vite from 8.3.6 to 8.3.7",
     "url": "https://github.com/Vital-OS/relax-dev/pull/36"
    }
   ],
