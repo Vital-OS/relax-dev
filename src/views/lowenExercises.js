@@ -1,87 +1,83 @@
-// Adaptations for Relax, not a transcription of the Lowens’ exercise sequence.
+// Numbers refer to Alexander and Leslie Lowen, The Way to Vibrant Health.
 export const lowenExercises = [
   {
-    title: 'Grounding · Den Boden spüren',
-    standing: [
-      'Stell dich etwa hüftbreit vor eine stabile Arbeitsplatte. Lege die Hände locker auf. Lass die Knie ein wenig nachgeben.',
-      'Verlagere dein Gewicht so wenig nach vorn, dass die Fersen am Boden bleiben. Spürst du mehr Druck unter den Fußballen?',
-      'Verlagere das Gewicht langsam zurück in die Mitte. Wiederhole die Bewegung einmal, wenn sie sich sicher anfühlt.',
+    number: '1', title: 'Vibration und Grounding · Vorbeuge',
+    original: 'Basic vibratory and grounding exercise',
+    steps: [
+      'Stell die Füße etwa 25 cm auseinander. Die Zehenspitzen zeigen ein wenig nach innen. Beuge die Knie.',
+      'Beuge dich vor, bis deine Fingerspitzen den Boden berühren. Lass den Kopf hängen. Die Fingerspitzen geben Orientierung, das Gewicht tragen die Beine.',
+      'Verlagere das Gewicht auf die Fußballen. Die Fersen dürfen sich dabei leicht lösen. Lass den Bauch frei und atme locker durch den geöffneten Mund.',
+      'Strecke die Knie langsam so weit, dass du an den Rückseiten der Oberschenkel einen Zug bemerkst. Die Knie bleiben leicht gebeugt. Beobachte, ob die Beine zu vibrieren beginnen.',
+      'Die Lowens beschreiben etwa eine Minute in dieser Haltung. Beuge zum Aufrichten die Knie wieder stärker und komm langsam hoch. Bleib mit nachgiebigen Knien stehen.',
     ],
-    seated: [
-      'Setz dich bequem auf einen festen Stuhl. Stell beide Füße ganz auf den Boden oder auf einen stabilen Fußschemel. Leg die Hände auf die Oberschenkel.',
-      'Gib mit beiden Füßen für einen Moment so wenig Druck nach unten, dass dein Gesäß auf dem Sitz bleibt.',
-      'Lass den Druck wieder nach. Wenn du die Füße nicht einsetzen kannst, spüre stattdessen, wo die Sitzfläche dich trägt.',
-    ],
-    notice: 'Wo spürst du jetzt am meisten Halt? Vergleiche links und rechts, ohne den Druck ausgleichen zu müssen.',
+    notice: 'Wo lag das Gewicht vor dem Aufrichten, wo liegt es jetzt? Spürst du die Beine noch vibrieren, nachdem du dich aufgerichtet hast?',
+    caution: 'Wenn der Boden nur mit Gewalt erreichbar ist oder du dich auf den Händen abstützen musst, lass die Vorbeuge aus. Verlängere die Haltung nicht, um Zittern zu erzeugen.',
   },
   {
-    title: 'Weiche Knie · Nachgeben und aufrichten',
-    standing: [
-      'Stütz dich an der Arbeitsplatte ab. Stell die Füße parallel und lass die Fersen unten.',
-      'Beuge die Knie ein kleines Stück in Richtung der Zehen. Stell dir vor, du wirst zwei Zentimeter kleiner. Der Oberkörper bleibt aufrecht.',
-      'Drück die Füße sanft in den Boden und richte dich wieder auf. Lass die Knie dabei locker. Wiederhole das höchstens zweimal.',
+    number: '2', title: 'Die Knie beugen',
+    original: 'Flexing the knees',
+    steps: [
+      'Stell dich so hin, wie du gewöhnlich stehst, die Füße etwa 20 cm auseinander. Prüfe zuerst, ob du die Knie durchdrückst und ob du mehr Gewicht auf den Fersen oder den Ballen spürst.',
+      'Richte die Füße parallel aus. Verlagere das Gewicht nach vorn auf die Ballen. Beide Fersen bleiben am Boden.',
+      'Beuge und strecke die Knie sechsmal langsam. Achte beim Aufrichten auf den Moment, in dem du die Knie gewöhnlich einrasten lässt.',
+      'Bleib anschließend mit leicht gebeugten Knien etwa 30 Sekunden stehen. Lass den Atem weiterfließen.',
     ],
-    seated: [
-      'Lass beide Füße unter den Knien stehen. Lege die Hände auf die Oberschenkel.',
-      'Neige dich aus der Hüfte ein wenig nach vorn, als wolltest du aufstehen. Bleib dabei sitzen. Spüre, wie die Füße etwas mehr Gewicht aufnehmen.',
-      'Komm langsam zurück, bis der Stuhl dich wieder vollständig trägt. Probiere es bei Bedarf ein zweites Mal.',
-    ],
-    notice: 'Was passiert mit den Oberschenkeln, wenn du mehr Gewicht abgibst? Falls sie vibrieren, kannst du die Belastung sofort verringern.',
+    notice: 'Wie viel Beweglichkeit bleibt in den Knien, wenn du dein Gewicht auf den Füßen spürst? Fühlt sich diese Haltung zunächst ungewohnt an?',
   },
   {
-    title: 'Gestützte Vorbeuge · Vibration wahrnehmen',
-    standing: [
-      'Steh mit weichen Knien vor der Arbeitsplatte. Lass beide Hände darauf liegen. Wähle genug Abstand, um die Hüfte etwas nach hinten zu bewegen.',
-      'Schieb das Becken langsam zurück und neige den Oberkörper aus der Hüfte leicht nach vorn. Halte den Kopf in Verlängerung des Rückens. Bleib vor einem starken Zug an der Beinrückseite stehen.',
-      'Bleib für einen ruhigen Atemzug. Beuge die Knie etwas mehr, stütz dich ab und komm langsam wieder hoch. Setz dich bei Bedarf hin.',
+    number: '3', title: 'Den Bauch loslassen',
+    original: 'Letting the belly out',
+    steps: [
+      'Stell die Füße etwa 20 cm auseinander und möglichst parallel. Beuge die Knie leicht.',
+      'Verlagere das Gewicht wieder nach vorn. Lass die Fersen am Boden und den Oberkörper aufgerichtet.',
+      'Gib die Spannung auf, mit der du die Bauchdecke einziehst. Lass den Bauch sein eigenes Gewicht annehmen. Du brauchst ihn dazu nicht herauszudrücken.',
+      'Atme ungefähr eine Minute in deinem eigenen Rhythmus. Beobachte besonders, was am Ende des Ausatmens geschieht.',
     ],
-    seated: [
-      'Stell die Füße etwas weiter auseinander. Lege beide Hände oberhalb der Knie auf die Oberschenkel.',
-      'Neige den Oberkörper leicht nach vorn. Lass die Hände einen Teil des Gewichts übernehmen. Der Kopf bleibt über der Brust, der Blick geht schräg nach unten.',
-      'Atme einmal bequem aus. Drück die Hände sanft auf die Oberschenkel und richte dich langsam wieder auf.',
-    ],
-    notice: 'Spürst du Zug, Wärme, ein feines Zittern oder gar keine Veränderung? Beende die Bewegung auch ohne Zittern. Lass die Vorbeuge aus, wenn Bücken Beschwerden macht.',
+    notice: 'Spannst du den Bauch gleich wieder an? Bis wohin kannst du die Atembewegung unterhalb des Nabels verfolgen?',
   },
   {
-    title: 'Kleiner Bogen · Raum im Brustkorb',
-    standing: [
-      'Steh mit lockeren Knien und einer Hand an der Arbeitsplatte. Lass den anderen Arm bequem hängen.',
-      'Hebe das Brustbein ganz leicht an, als würdest du ein Abzeichen am Shirt zeigen. Halte das Becken über den Füßen und den Blick geradeaus.',
-      'Atme in deinem Tempo weiter. Lass das Brustbein wieder sinken. Bleib aufrecht und vermeide ein Hohlkreuz.',
+    number: '4', title: 'Der Bogen',
+    original: 'The bow or arch',
+    steps: [
+      'Stell die Füße etwa 45 cm auseinander und dreh die Zehen leicht nach innen. Lege beide Fäuste hinten an die Taille, die Knöchel zeigen nach oben.',
+      'Beuge die Knie, während beide Fersen am Boden bleiben. Lass das Gewicht auf den Fußballen und das Becken nach vorn kommen.',
+      'Wölbe den Oberkörper über die Fäuste nach hinten. Stell dir von der Seite eine durchgehende Kurve von den Füßen über das Becken bis zur Brust vor. Atme bis in den Bauch.',
+      'Komm aus der Rückbeuge in die Senkrechte und löse die Hände. Die Lowens lassen hier erneut Übung 1 folgen. Beuge dafür die Knie und geh wie oben beschrieben in die Vorbeuge.',
     ],
-    seated: [
-      'Lehn dich bequem an. Lass die Füße oder die Sitzfläche dein Gewicht tragen und lege die Hände auf die Beine.',
-      'Lass die Schultern locker und richte die Brust ein kleines Stück auf. Kopf und Becken bleiben ruhig. Du brauchst dich nicht nach hinten zu beugen.',
-      'Lass mit dem nächsten Ausatmen die Anstrengung nach und spüre die Rückenlehne.',
-    ],
-    notice: 'Wo bewegt sich der Brustkorb beim Atmen? Wird der Rücken eng, lass das Anheben weg und beobachte nur den Atem.',
+    notice: 'Vergleiche die zweite Vorbeuge mit der ersten. Wie reagieren die Beine auf die Belastung durch den Bogen? Hat sich der Kontakt zum Boden verändert?',
+    caution: 'Bei Druck im unteren Rücken oder in den Knien löse den Bogen sofort. Lass ihn bei Rückenbeschwerden, unsicherem Stand oder eingeschränkter Rückbeuge aus. Übe ihn im Zweifel zuerst unter fachlicher Anleitung.',
   },
   {
-    title: 'Atem und Stimme · Ein leiser Ton',
-    standing: [
-      'Steh sicher mit weichen Knien. Stütz dich bei Bedarf mit einer Hand ab. Leg die andere Hand locker seitlich an die unteren Rippen.',
-      'Spüre einen normalen Atemzug. Lass beim nächsten Ausatmen kurz ein leises „mmm“ erklingen. Lass Luft übrig.',
-      'Löse die Lippen und lass die nächste Einatmung von selbst kommen. Wiederhole den Ton einmal oder bleib still.',
+    number: '5', title: 'Bauchatmung in Rückenlage',
+    original: 'Belly breathing',
+    steps: [
+      'Leg dich auf den Rücken. Stelle die Füße mit etwa 38 cm Abstand flach auf die Unterlage. Die Knie sind gebeugt, die Zehen zeigen leicht nach außen.',
+      'Lass den Kopf bequem aufliegen und den Hals frei. Lege die Hände locker auf den Bauch, damit du seine Bewegung spüren kannst.',
+      'Beobachte etwa eine Minute lang, wie sich die Bauchdecke beim Einatmen hebt und beim Ausatmen senkt. Spüre gleichzeitig die Bewegung des Brustkorbs.',
     ],
-    seated: [
-      'Lehn dich an und lass den Kiefer locker. Lege eine Hand an die unteren Rippen oder beide Hände in den Schoß.',
-      'Atme wie gewohnt. Summe beim Ausatmen kurz und leise „mmm“. Wenn du lieber still bleibst, spüre die Bewegung der Rippen.',
-      'Beende das Summen, solange es leicht ist. Lass den Atem wieder frei fließen.',
-    ],
-    notice: 'Wo war der Ton zu spüren, etwa an den Lippen oder im Brustkorb? Ein absichtlich erzeugter Summton kann ebenfalls vibrieren.',
+    notice: 'Bewegen sich Bauch und Brustkorb gemeinsam? An welcher Stelle unterbrichst du den Atem vielleicht für einen Augenblick?',
   },
   {
-    title: 'Grenzen ausdrücken · Eine Stopp-Geste',
-    standing: [
-      'Bleib mit beiden Füßen am Boden und halte dich bei Bedarf mit einer Hand fest. Schau auf einen neutralen Punkt im Raum.',
-      'Hebe eine offene Hand bequem vor dich, die Handfläche zeigt nach vorn. Lass den Ellenbogen gebeugt. Sag in Gesprächslautstärke „Stopp“, wenn du möchtest.',
-      'Lass den Arm sinken. Schau dich im Raum um und spüre wieder beide Füße.',
+    number: '5A', title: 'Das Becken im Atemrhythmus kippen',
+    original: 'Rocking the pelvis',
+    steps: [
+      'Bleib in der Rückenlage aus Übung 5. Beide Füße stehen auf dem Boden. Lass das Gewicht des Beckens auf der Unterlage.',
+      'Kippe beim Einatmen das Becken ein wenig nach hinten, sodass sich der Abstand zwischen Lendenwirbelsäule und Boden leicht vergrößert. Der Bauch hebt sich.',
+      'Rolle beim Ausatmen das Becken wieder vor. Dabei nähert sich der untere Rücken der Unterlage. Lass den Atem das Tempo bestimmen.',
+      'Lass die Bewegung kleiner werden und schließlich auslaufen. Bleib mit aufgestellten Füßen liegen.',
     ],
-    seated: [
-      'Spüre Sitzfläche und Rückenlehne. Lass die Unterarme auf den Oberschenkeln oder Armlehnen ruhen.',
-      'Drehe eine Handfläche nach vorn. Eine kleine Bewegung reicht. Sag leise „Stopp“ oder stell dir das Wort nur vor.',
-      'Lege die Hand wieder ab und schau dich im Raum um. Lass die Schultern sinken.',
+    notice: 'Wie weit bewegt sich die Bauchdecke jetzt im Vergleich zur ruhigen Rückenlage? Bleibt die Bewegung fließend, wenn du die Gesäßmuskeln locker lässt?',
+  },
+  {
+    number: '6', title: 'Atmung und Vibration',
+    original: 'Breathing and vibrating',
+    steps: [
+      'Beginne in Rückenlage wie bei Übung 5. Hebe die Beine an und richte sie zur Decke. Lass in den Knien etwas Spiel.',
+      'Zieh die Fußspitzen zu dir und schiebe die Fersen nach oben, als würdest du mit ihnen gegen eine unsichtbare Decke drücken. Das Becken bleibt liegen.',
+      'Halte die Richtung der Fersen und lass den Atem kommen und gehen. Beobachte, ob die Beine vibrieren und wie sich dabei die Atmung verändert.',
+      'Im Buch folgt nach etwa einer Minute die Ruheposition. Beuge die Knie, stell die Füße wieder auf und lass die Beine ausruhen.',
     ],
-    notice: 'Wie verändert sich deine Haltung mit der Geste? Bleib bei der Bewegung im Hier und Jetzt. Du brauchst keine belastende Situation aufzurufen.',
+    notice: 'Vergleiche den Atem mit Übung 5. Was hat sich von selbst verändert, als die Beine gearbeitet haben?',
+    caution: 'Wenn du den Rücken verspannst oder den Atem anhältst, stell die Füße wieder ab. Bei Kribbeln, Benommenheit oder beginnenden Krämpfen sofort pausieren und normal weiteratmen.',
   },
 ]
