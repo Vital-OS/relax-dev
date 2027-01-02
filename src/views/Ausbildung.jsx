@@ -1,3 +1,5 @@
+import LowenPractice from './LowenPractice.jsx'
+import { lowenExercises } from './lowenExercises.js'
 import { CLOUD_MODE } from '../lib/cloudMode.js'
 import { useEffect, useMemo, useState } from 'react'
 import { storeGated } from '../components/StoreGate.jsx'
@@ -69,6 +71,9 @@ function practiceDescription(item) {
 
 const getCompleteRelaxSessionHistory = () => loadPracticeHistory(getRelaxSessionHistory)
 
+const lowenMethod = METHODS.find(item => item.name === 'Bioenergetik nach Alexander Lowen')
+const lowenTopics = lowenExercises.map(item => item.title).join(' ')
+
 function MethodReading({ method, onSelect, children }) {
   if (!method.history) return children
   return <ReichTabs history={method.history} onSelect={onSelect}>{children}</ReichTabs>
@@ -76,7 +81,7 @@ function MethodReading({ method, onSelect, children }) {
 
 function ReichTabs({ history, onSelect, children }) {
   const [active, setActive] = useState(0)
-  const lowen = METHODS.find(item => item.name === 'Bioenergetik nach Alexander Lowen')
+  const lowen = lowenMethod
   function changeTab(event, index) {
     const next = { ArrowRight: 1 - index, ArrowLeft: 1 - index, Home: 0, End: 1 }[event.key]
     if (next === undefined) return
@@ -248,7 +253,7 @@ function Ausbildung({ onNavigate }) {
   const caseProgressCount = caseProgress.filter(item => item.done).length
   const query = methodQuery.trim().toLocaleLowerCase('de-AT')
   const matchingMethods = METHODS.filter(item => {
-    const text = `${item.history?.flat().join(' ') ?? ''} ${item.name} ${item.focus} ${item.practice} ${item.source}`.toLocaleLowerCase('de-AT')
+    const text = `${item === lowenMethod ? lowenTopics : ''} ${item.history?.flat().join(' ') ?? ''} ${item.name} ${item.focus} ${item.practice} ${item.source}`.toLocaleLowerCase('de-AT')
     // Das Kürzel TRE soll nicht auch „Stress“ finden.
     return query === 'tre' ? /\btre\b/.test(text) : text.includes(query)
   })
@@ -684,6 +689,7 @@ function Ausbildung({ onNavigate }) {
           <p className="mt-1 text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>{method.practice}</p>
           <h3 className="mt-4 text-sm font-bold">Anpassung & Selbstbestimmung</h3>
           <p className="mt-1 text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>{method.adapt}</p>
+          {method === lowenMethod && <LowenPractice />}
           {method.name === 'Progressive Muskelrelaxation (PMR)' && (
             <section className="mt-4 rounded-xl border p-4 space-y-3" style={{ background: 'var(--bg2)', borderColor: 'var(--line)' }} aria-label="Geführte PMR-Langform">
               <div className="text-sm font-bold">PMR-Langform · 20 Schritte</div>

@@ -2,7 +2,7 @@
 
 ## Dokumentationspflicht
 
-[Ausbildung und Methodenkarten zu Reich (inkl. Freud und Orgon), Lowen und TRE](ARCHITECTURE.md#ausbildung--methoden)
+[Ausbildung und Methodenkarten zu Reich (inkl. Freud und Orgon), Lowen (mit sechs Übungen) und TRE](ARCHITECTURE.md#ausbildung--methoden)
 
 Jede Änderung und Erweiterung muss im selben Commit in der fachlich passenden
 Dokumentation beschrieben und von hier aus intuitiv verlinkt werden. Der Einstieg
